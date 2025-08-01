@@ -157,6 +157,7 @@
 - Пикабу / [Лучшие курсы по работе с нейросетями](https://pikabu.ru/story/luchshie_kursyi_po_rabote_s_neyrosetyami_11771890)
 - Naked-Science.ru / [Ученые обнаружили предел полезности данных для обучения нейросетей](https://naked-science.ru/article/column/dannyh-dlya-obucheniya-ne)
 - [Where exactly is calculus used in neural networks?](https://www.linkedin.com/posts/sreedath-panat_where-exactly-is-calculus-used-in-neural-activity-7322568030234824704-iYZX/)
+- Хабр / [Почему Python стал языком нейросетей и как это работает на практике](https://habr.com/ru/companies/netologyru/articles/926880/)
 
 # Use cases, case studies
 

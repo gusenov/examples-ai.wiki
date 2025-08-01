@@ -177,6 +177,9 @@
 
 # Critique
 
+- [AI: great expectations](https://people.csail.mit.edu/brooks/idocs/AI_hype_1988.pdf) by *Rodney Brooks*  (MAR 28 1988)
+   - *"Every so often a new AI development comes along and great excitement ensues as people stumble over themselves convinced that the key to intelligence has been unlocked." Me writing about AI overhype 37+ years ago. Old dogs, old tricks. Yes, I did look like that.*
+   - [A must-read for everyone involved in AI.](https://www.linkedin.com/posts/yann-lecun_aihype1988pdf-activity-7342872130516119553-JO8z/) *(Yann LeCun)*
 - CNews / [Британский макроэкономист: ИИ бесполезен, это пузырь, который сильно напоминает доткомы, и последствия будут такими же](https://www.cnews.ru/news/top/2024-07-15_hajp_vokrug_ii_chrevat_krahom)  *16 Июля 2024*
 - iXBT / [Искусственный интеллект – всего лишь иллюзия? Исследование Apple ставит под сомнение способности искусственного интеллекта](https://www.ixbt.com/live/science/iskusstvennyy-intellekt-vsego-lish-illyuziya-issledovanie-apple-stavit-pod-somnenie-sposobnosti-iskusstvennogo-intellekta.html)  *20 октября 2024*
 - dev.by / [СЕО «китайского Google»: ИИ-пузырь сметёт 99% игроков](https://devby.io/news/seo-kitaiskogo-google-ii-puzyr-smetyot-99-igrokov)  *22 октября 2024*
@@ -194,6 +197,7 @@
 - [“Craftsman is knowing how to work, Art is knowing when to stop”](https://www.linkedin.com/posts/linasbeliunas_ben-affleck-probably-dropped-the-best-talk-activity-7347587903767638017-Zd-h/) by *Ben Affleck*
 - Хабр / [AGI математически невозможен, но хайп уже не остановить](https://habr.com/ru/companies/ruvds/articles/928170/)  *2025-07-28*
 - Хабр / [Крах ИИ: Почему нейросети не пережили свою первую зиму](https://habr.com/ru/articles/931486/)  *2025-07-28*
+- SecurityLab.ru / [Ваш ChatGPT — философский инвалид. Он не способен на прыжок за пределы системы](https://www.securitylab.ru/news/561845.php)  *29 июля, 2025*
 
 # Risks
 
@@ -315,6 +319,14 @@
 - r/learnmachinelearning / [Roadmap to Becoming an AI Engineer in 8 to 12 Months (From Scratch).](https://www.reddit.com/r/learnmachinelearning/comments/1g6d4cz/roadmap_to_becoming_an_ai_engineer_in_8_to_12/)
 - roadmap.sh / [AI Engineer Roadmap](https://roadmap.sh/ai-engineer)
 - [Step-by-Step AI Engineer Roadmap!](https://www.linkedin.com/feed/update/urn:li:groupPost:7039829-7259422581030596610/)
+
+# Papers
+
+- [Top AI papers you should read](https://www.linkedin.com/posts/aishwarya-srinivasan_if-youre-an-ai-professional-these-are-10-activity-7355262864573554688-zYtB/)
+
+# Device
+
+- iXBT / [Microsoft разрабатывает концепт носимого ИИ-устройства Copilot Fellow](https://www.ixbt.com/live/gadgets/microsoft-razrabatyvaet-koncept-nosimogo-ii-ustroystva-copilot-fellow.html)  *5 июля 2025*
 
 # LOLZ
 
