@@ -1,4 +1,8 @@
+# misc.
+
 - [Компьютерное зрение: что это, где применяется - задачи и технологии компьютерного зрения](https://practicum.yandex.ru/blog/chto-takoe-kompyuternoe-zrenie/)
+- freeCodeCamp.org
+   - [Use Arduinos for Computer Vision](https://www.freecodecamp.org/news/use-arduinos-for-computer-vision/)
 
 # History
 

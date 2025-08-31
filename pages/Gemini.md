@@ -1,5 +1,7 @@
 # misc.
 
+- [r/GeminiAI](https://www.reddit.com/r/GeminiAI/)
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)  *An open-source AI agent that brings the power of Gemini directly into your terminal.*
 - WIRED / [Google’s Gemini Is the Real Start of the Generative AI Boom](https://www.wired.com/story/google-gemini-generative-ai-boom/)  *DEC 7, 2023*
 - YouTube / @Fireship / [Google has the best AI now, but there's a problem...](https://www.youtube.com/watch?v=xPA0LFzUDiE)  *Feb 24, 2024*
 - 3ДНьюс / [Передовые ИИ-модели Google Gemini уже через год смогут работать на смартфонах локально](https://3dnews.ru/1100938/google-so-sleduyushchego-goda-sobiraetsya-razvyortivat-na-telefonah-peredovie-iimodeli)  *28.02.2024*

@@ -53,6 +53,7 @@
 - [How to Think Computationally about AI, the Universe and Everything](https://writings.stephenwolfram.com/2023/10/how-to-think-computationally-about-ai-the-universe-and-everything/) by *Stephen Wolfram*
 - Quanta Magazine / [The Strange Physics That Gave Birth to AI](https://www.quantamagazine.org/the-strange-physics-that-gave-birth-to-ai-20250430/) by *Elise Cutts*
    - Хабр / [Странная физика, которая дала жизнь искусственному интеллекту](https://habr.com/ru/companies/first/articles/923422/)
+- [You can have the most advanced AI model in the world, but if your data is garbage, your output will be too.](https://www.linkedin.com/feed/update/urn:li:activity:7363313941688545281/)
 
 # History
 
@@ -219,6 +220,7 @@
 - [Как искусственный интеллект привел к ренессансу атомной энергетики](https://kz.kursiv.media/2024-10-26/mhvr-nuclear-green-ai/)  *26 октября 2024*
 - 3ДНьюс / [Через пять лет ИИ-суперкомпьютер потребует для работы 9 атомных реакторов и будет стоить как три годовых бюджета Москвы](https://3dnews.ru/1121870/cherez-pyat-let-iisuperkompyuter-potrebuet-dlya-raboti-9-atomnih-rektorov-ibudet-stoit-kak-tri-godovih-byudgeta-moskvi)  *25.04.2025*
 - 3ДНьюс / [Илон Маск заявил, что следующей проблемой для отрасли ИИ станет нехватка электроэнергии](https://3dnews.ru/1123188/ilon-mask-zayavil-chto-sleduyushchey-problemoy-dlya-otrasli-ii-stanet-nehvatka-elektroenergii)  *21.05.2025*
+- Хабр / [Google снизил энергопотребление AI-запросов в 33 раза: что это значит для будущего ИИ](https://habr.com/ru/companies/ru_mts/articles/942078/)  *29 авг 2025*
 
 # Monetization
 
