@@ -36,6 +36,8 @@
 - HuggingFace.com / [Learn](https://huggingface.co/learn) / [Diffusion Models Course](https://huggingface.co/learn/diffusion-course/unit0/1)
 - [The core of machine learning is optimization. The core of optimization is gradient descent.](https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_the-core-of-machine-learning-is-optimization-activity-7338180811893940224-IyWR/)
 - Ведомости.Технологии и инновации / [Как обучить модели машинного обучения быстро и просто](https://www.vedomosti.ru/technologies/outlook/columns/2024/12/10/1077862-obuchit-modeli-obucheniya)  *10 декабря 2024*
+- freeCodeCamp.org
+   - [Learn ml5.js for Machine Learning in JavaScript](https://www.freecodecamp.org/news/learn-ml5js-for-machine-learning-in-javascript/)  *ml5.js is a JavaScript machine learning library that lets you access ML models right in the browser. You can also use it to train neural networks in the browser.*
 
 # GitHub
 

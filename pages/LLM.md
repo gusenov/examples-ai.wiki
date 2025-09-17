@@ -54,6 +54,8 @@
    - LLMARENA / [Оценка систем LLM: основные метрики, бенчмарки и лучшие практики](https://llmarena.team/blog/ocenka-sistem-llm-osnovnye-metriki-benchmarki-i-luchshie-praktiki)
 - Хабр / [Языковые модели ИИ тестируют на способность рассуждать в игре «Phoenix Wright: Ace Attorney»](https://habr.com/ru/companies/bothub/news/904828/)  *27 апр 2025*
 - Хабр / [Mistral AI публикует первую комплексную оценку жизненного цикла большой языковой модели](https://habr.com/ru/companies/bothub/news/931600/)  *2025-07-28*
+- [comet-ml/opik](https://github.com/comet-ml/opik)  *Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.*
+   - [Build faster, better, and cheaper LLM systems!](https://www.linkedin.com/posts/daily-dose-of-ds_build-faster-better-and-cheaper-llm-systems-activity-7369587648765587458-iuqB/)
 
 # Courses
 

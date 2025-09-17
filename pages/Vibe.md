@@ -9,6 +9,11 @@
 - SecurityLab.ru / [Вайб-кодинг: когда код пишется «на глаз» и это (почти) работает](https://www.securitylab.ru/news/560107.php)  *5 июня, 2025*
 - iXBT / [Вайб-кодинг: будущее программирования или временный тренд?](https://www.ixbt.com/live/sw/vayb-koding-buduschee-programmirovaniya-ili-vremennyy-trend.html)  *10 июня 2025*
 
+# What's next
+
+- [Vibe coding is dead: Agentic swarm coding is the new enterprise moat](https://venturebeat.com/ai/vibe-coding-is-dead-agentic-swarm-coding-is-the-new-enterprise-moat)  *September 12, 2025*
+   - Хабр / [Вайбкодинг мертв. На смену пришло агентное роевое программирование](https://habr.com/ru/companies/technokratos/articles/947152/)
+
 # Courses
 
 - DeepLearning.AI / [Vibe Coding 101 with Replit](https://www.deeplearning.ai/short-courses/vibe-coding-101-with-replit/)
