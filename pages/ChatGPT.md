@@ -1,3 +1,7 @@
+# History, evolution
+
+- [The evolution of GPTs from 2019 to 2025.](https://www.linkedin.com/posts/avi-chawla_the-evolution-of-gpts-from-2019-to-2025-activity-7372909215939481601-3VWg/)
+
 # misc.
 
 - [0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN)  *ChatGPT DAN, Jailbreaks prompt*

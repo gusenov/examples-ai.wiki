@@ -132,6 +132,7 @@
 - [LessWrong.com](https://www.lesswrong.com/)
    - [Can you get AGI from a Transformer?](https://www.lesswrong.com/posts/SkcM4hwgH3AP6iqjs/can-you-get-agi-from-a-transformer) by *Steven Byrnes*
    - [Modern Transformers are AGI, and Human-Level](https://www.lesswrong.com/posts/gP8tvspKG79RqACTn/modern-transformers-are-agi-and-human-level) by *abramdemski*
+- [Transformer Explainer: LLM Transformer Model Visually Explained](https://poloclub.github.io/transformer-explainer/)
 
 # Courses
 

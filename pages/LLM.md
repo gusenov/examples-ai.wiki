@@ -1,3 +1,5 @@
+- [[RAG|RAG]]
+
 # [Key|core|essential] concepts, terminology, nomenclature
 
 - Хабр / [Ключевые понятия LLM](https://habr.com/ru/companies/bothub/articles/928752/)
@@ -21,6 +23,7 @@
 - [Ollama](https://ollama.com/)
    - [ollama/ollama](https://github.com/ollama/ollama)  *Get up and running with Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.*
 - [darrenburns/elia](https://github.com/darrenburns/elia?tab=readme-ov-file)  *A snappy, keyboard-centric terminal user interface for interacting with large language models. Chat with ChatGPT, Claude, Llama 3, Phi 3, Mistral, Gemma and more.*
+- [lya Sutskever has confirmed that LLMs scaling has plateaued.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_lya-sutskever-has-confirmed-that-llms-scaling-activity-7372600215268380672-q8bC/)
 
 # MCP (Model Context Protocol)
 
@@ -67,3 +70,8 @@
 # Interview Prep
 
 - [Top 50 LLM Interview Questions](https://www.linkedin.com/posts/daily-dose-of-ds_top-50-llm-interview-questions-great-resource-activity-7349293884620840960-6gFJ/)
+
+# Critique
+
+- YouTube / [Richard Sutton – Father of RL thinks LLMs are a dead end](https://www.youtube.com/watch?v=21EYKqUsPfg)
+   - [Is AI engaged in high-dimensional curve fitting, or is it capable of causal reasoning?](https://www.linkedin.com/posts/yxjiang_richard-sutton-father-of-rl-thinks-llms-activity-7378104365867474944--Ht-/) by *Yexi Jiang*

@@ -7,6 +7,7 @@
 - [[Vibe|Vibe]]
 - [[Gemini|Gemini]]
 - [[ChatGPT|ChatGPT]]
+- [[Copilot|Copilot]]
 - [[Generative AI|Generative AI]]
 
 # [Key|core|essential] concepts, terminology, nomenclature
@@ -54,6 +55,7 @@
 - Quanta Magazine / [The Strange Physics That Gave Birth to AI](https://www.quantamagazine.org/the-strange-physics-that-gave-birth-to-ai-20250430/) by *Elise Cutts*
    - Хабр / [Странная физика, которая дала жизнь искусственному интеллекту](https://habr.com/ru/companies/first/articles/923422/)
 - [You can have the most advanced AI model in the world, but if your data is garbage, your output will be too.](https://www.linkedin.com/feed/update/urn:li:activity:7363313941688545281/)
+- [6 frameworks to integrate AI into organizations!](https://www.linkedin.com/feed/update/urn:li:activity:7375747548692537344/)
 
 # History
 
@@ -209,6 +211,7 @@
 - Спорт-Экспресс / [Как нейросети вредят планете: вред ChatGPT для экологии](https://www.sport-express.net/zozh/hobby/reviews/kak-neyroseti-vredyat-planete-vred-chatgpt-dlya-ekologii-2320442/)  *23 апр 2025*
 - iXBT / [ИИ-угрозы оказались ближе, чем кажется: люди боятся не восстания машин, а алгоритмов](https://www.ixbt.com/news/2025/04/25/iiugrozy-okazalis-blizhe-chem-kazhetsja-ljudi-bojatsja-ne-vosstanija-mashin-a-algoritmov.html)  *25 апреля 2025*
    - *людей тревожат не гипотетические «восстания машин», а уже существующие проблемы — например, автоматизация рабочих мест или алгоритмическая предвзятость при приёме на работу*
+- The Guardian / [If Anyone Builds it, Everyone Dies review – how AI could kill us all](https://www.theguardian.com/books/2025/sep/22/if-anyone-builds-it-everyone-dies-review-how-ai-could-kill-us-all)  *22 Sep 2025*
 
 # Energy
 
@@ -297,6 +300,7 @@
 - AWS / [AI Use Cases and Resources](https://aws.amazon.com/ai/use-cases/)  *AI Use Case Explorer*
 - Microsoft AI / [AI Use Cases for Business Leaders](https://info.microsoft.com/ww-landing-ai-use-cases-for-business-leaders.html)
 - Oracle / [AI Use Cases in Retail, Healthcare, and More](https://www.oracle.com/artificial-intelligence/ai-use-cases-ebook/)
+- [This is how the Gates Foundation is thinking about AI’s potential.](https://www.linkedin.com/posts/williamhgates_goalkeepers2030-activity-7377021163274878976-jdMm/) (Bill Gates)
 
 # AI Race
 
@@ -308,6 +312,7 @@
 - [Германия планирует прорыв в области развития ИИ](https://www.inform.kz/ru/germaniya-planiruetproriv-voblasti-razvitiya-ii-58d602)  *16 Июль 2025*
 - [Meta забрала лучших из OpenAI](https://www.linkedin.com/posts/nfactorial-school_meta-%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D0%BB%D0%B0-%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85-%D0%B8%D0%B7-openai-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9-ugcPost-7355565722577633281-DJAr/)  *2025-07-28*
 - ВФокусе Mail / [Эксперт назвал главную гонку будущего в сфере ИИ](https://vfokuse.mail.ru/article/ekspert-nazval-glavnuyu-gonku-buduschego-v-sfere-ii-67162445/)  *25 июля 2025*
+- dev.by / [Цукерберг: лучше «впустую потратить пару сотен миллиардов», чем не успеть создать сверхразум](https://devby.io/news/tsukerberg-luchshe-vpustuu-potratit-paru-soten-milliardov-chem-ne-uspet-sozdat-sverhrazum)  *19 сентября 2025*
 
 # Benchmarks
 
@@ -333,3 +338,8 @@
 # LOLZ
 
 - [Trying to keep up with AI News](https://www.linkedin.com/posts/ivett-%C3%B6rd%C3%B6g-03aa9035_ai-agi-llm-activity-7319979626426957825-DmkN/)
+- [Software engineers watching the AI bubble pop](https://www.linkedin.com/posts/javascript-developer_activity-7377250486476804096-fXQj/)
+
+# Versus
+
+- [LLM vs Generative AI vs AI Agents vs Agentic AI](https://www.linkedin.com/posts/pramod-data_llm-large-language-model-focused-on-activity-7376837824383344640-Zt4k/)

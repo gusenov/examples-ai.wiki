@@ -13,3 +13,8 @@
 # Problems, open problems
 
 - Хабр / [Проблемы текстовых ИИ. Почему текущие промпты не спасают? Решение](https://habr.com/ru/companies/timeweb/articles/900746/)
+
+# Critique
+
+- [Write the damn code](https://antonz.org/write-code/)
+   - *[You are a software engineer. Don't become a prompt refiner.](https://www.linkedin.com/posts/nalgeon_write-the-damn-code-activity-7377288808641372160-xvPm/)*

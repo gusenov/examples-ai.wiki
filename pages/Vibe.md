@@ -1,3 +1,5 @@
+# misc.
+
 - MIT Technology Review / [What is vibe coding, exactly?](https://www.technologyreview.com/2025/04/16/1115135/what-is-vibe-coding-exactly/)
    - [LinkedIn](https://www.linkedin.com/posts/mit-technology-review_what-is-vibe-coding-exactly-activity-7318292102038118401-3ZFS/)
 - Hackaday.com / [Ask Hackaday: Vibe Coding](https://hackaday.com/2025/04/09/ask-hackaday-vibe-coding/)  *The practice of writing software by describing the problem to an AI large language model and using the code it generates.*
@@ -18,3 +20,7 @@
 
 - DeepLearning.AI / [Vibe Coding 101 with Replit](https://www.deeplearning.ai/short-courses/vibe-coding-101-with-replit/)
    - [Andrew Ng](https://www.linkedin.com/posts/andrewyng_new-short-course-vibe-coding-101-with-replit-activity-7310695523533885440-do3O/)
+
+# Monetization
+
+- dev.by / [Программисты зарабатывают на починке кода, созданного вайб-кодерами](https://devby.io/news/programmisty-zarabatyvaut-na-pochinke-koda-sozdannogo-vaib-koderami)
