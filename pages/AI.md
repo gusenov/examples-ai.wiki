@@ -9,6 +9,7 @@
 - [[ChatGPT|ChatGPT]]
 - [[Copilot|Copilot]]
 - [[Generative AI|Generative AI]]
+- [[Claude|Claude]]
 
 # [Key|core|essential] concepts, terminology, nomenclature
 
@@ -224,6 +225,7 @@
 - 3ДНьюс / [Через пять лет ИИ-суперкомпьютер потребует для работы 9 атомных реакторов и будет стоить как три годовых бюджета Москвы](https://3dnews.ru/1121870/cherez-pyat-let-iisuperkompyuter-potrebuet-dlya-raboti-9-atomnih-rektorov-ibudet-stoit-kak-tri-godovih-byudgeta-moskvi)  *25.04.2025*
 - 3ДНьюс / [Илон Маск заявил, что следующей проблемой для отрасли ИИ станет нехватка электроэнергии](https://3dnews.ru/1123188/ilon-mask-zayavil-chto-sleduyushchey-problemoy-dlya-otrasli-ii-stanet-nehvatka-elektroenergii)  *21.05.2025*
 - Хабр / [Google снизил энергопотребление AI-запросов в 33 раза: что это значит для будущего ИИ](https://habr.com/ru/companies/ru_mts/articles/942078/)  *29 авг 2025*
+- [When the Cloud Leaves Earth: The Coming Age of Orbital Intelligence](https://www.linkedin.com/feed/update/urn:li:activity:7380856544319680512/)
 
 # Monetization
 

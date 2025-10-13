@@ -24,3 +24,7 @@
 # Monetization
 
 - dev.by / [Программисты зарабатывают на починке кода, созданного вайб-кодерами](https://devby.io/news/programmisty-zarabatyvaut-na-pochinke-koda-sozdannogo-vaib-koderami)
+
+# Critique
+
+- [AI won’t build your startup for you](https://www.linkedin.com/posts/hectorterrero_ai-wont-build-your-startup-for-you-there-activity-7382729795773599744-mXwg/)
