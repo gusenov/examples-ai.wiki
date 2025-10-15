@@ -76,3 +76,4 @@
 
 - YouTube / [Richard Sutton – Father of RL thinks LLMs are a dead end](https://www.youtube.com/watch?v=21EYKqUsPfg)
    - [Is AI engaged in high-dimensional curve fitting, or is it capable of causal reasoning?](https://www.linkedin.com/posts/yxjiang_richard-sutton-father-of-rl-thinks-llms-activity-7378104365867474944--Ht-/) by *Yexi Jiang*
+- iXBT / [Миф о «разуме» ИИ развеян: исследование учёных показало, что LLM не способны к настоящему логическому рассуждению](https://www.ixbt.com/news/2025/08/14/mif-o-razume-ii-razvejan-issledovanie-uchjonyh-pokazalo-chto-llm-ne-sposobny-k-nastojashemu-logicheskomu-rassuzhdeniju.html)  *14 августа 2025*

@@ -1,3 +1,8 @@
+- [[Neural networks|Neural networks]]
+- [[RL|RL]]
+
+# misc.
+
 - [HEP Software Foundation Training Material](https://github.com/hsf-training)
    - [Introduction to Machine Learning](https://hsf-training.github.io/hsf-training-ml-webpage/)
    - [Machine Learning on GPU](https://hsf-training.github.io/hsf-training-ml-gpu-webpage/)
@@ -98,41 +103,6 @@
 - ["Pattern Recognition and Machine Learning"](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) by [@ChrisBishopMSFT](https://twitter.com/ChrisBishopMSFT)
 - **[The Shape of Data. Geometry-Based Machine Learning and Data Analysis in R](https://nostarch.com/shapeofdata)** by *Colleen M. Farrelly and Yaé Ulrich Gaba* - 264 pages
 - [Encyclopedia of Machine Learning](https://link.springer.com/referencework/10.1007/978-0-387-30164-8) - 1031 pages
-
-# Deep Learning
-
-- [Dive into Deep Learning (book)](http://d2l.ai/) *provide a good balance of theory and hands-on code examples*
-- [Introduction to Deep Learning](https://sebastianraschka.com/blog/2021/dl-course.html)
-- NVIDIA
-   - [NVIDIA Deep Learning Institute](https://courses.nvidia.com/courses/)
-   - [NVIDIA On-Demand](https://www.nvidia.com/en-us/on-demand/)  *Explore the extensive catalog of sessions, podcasts, demos, research posters and more.*
-      - [Introduction to Graph Neural Networks](https://www.nvidia.com/en-us/on-demand/session/gtcfall22-dlit41288/)
-   - [NVIDIA/DeepLearningExamples](https://github.com/NVIDIA/DeepLearningExamples)  *State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.*
-- **[3D Deep Learning with Python](https://www.packtpub.com/product/3d-deep-learning-with-python/9781803247823)** by *Xudong Ma , Vishakh Hegde , Lilit Yolyan* - 236 pages
-- [Python Deep Learning Tutorial](https://www.tutorialspoint.com/python_deep_learning/)
-- Stepik / [Школа глубокого обучения МФТИ](https://stepik.org/org/dlschool)
-- [O’Reilly / Build a super fast deep learning machine for under $1,000](https://www.oreilly.com/content/build-a-super-fast-deep-learning-machine-for-under-1000/)
-- HuggingFace.com / [Learn](https://huggingface.co/learn) / [Deep Reinforcement Learning Course](https://huggingface.co/learn/deep-rl-course/)
-- freeCodeCamp.org / [Understanding Deep Learning Research Tutorial - Theory, Code, and Math](https://www.freecodecamp.org/news/understanding-deep-learning-research-tutorial-theory-code-and-math/)
-
-# Reinforcement Learning
-
-- Forbes / [The Rise And Rise Of Reinforcement Learning: AI’s Quiet Revolution](https://www.forbes.com/sites/paulxmccarthy/2025/04/19/the-rise-and-rise-of-reinforcement-learning-ais-quiet-revolution/)  *Apr 19, 2025*
-
-# Transformers
-
-- Wikipedia
-   - [Transformer (machine learning model)](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model))
-      - [Трансформер (модель машинного обучения)](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B5%D1%80_(%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F))
-         - Трансформеры используются в Яндекс.Переводчике, Яндекс.Новостях, Google Переводчике, [GPT-3](https://en.wikipedia.org/wiki/GPT-3).
-- YouTube
-   - [Transformers from the Ground Up](https://www.youtube.com/watch?v=OGGhpLBeCuI&ab_channel=PyData) by *Sebastian Raschka*
-- Medium / [Drawing the Transformer Network from Scratch (Part 1)](https://medium.com/data-science/drawing-the-transformer-network-from-scratch-part-1-9269ed9a2c5e) by *Thomas Kurbiel*
-   - [LinkedIn](https://www.linkedin.com/posts/andreashorn1_%F0%9D%97%9C%F0%9D%97%BB-%F0%9D%97%B0%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%B2-%F0%9D%98%86%F0%9D%97%BC%F0%9D%98%82-%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%98%84%F0%9D%97%BC%F0%9D%97%BB%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-activity-7321201391245377536-QY9d/)
-- [LessWrong.com](https://www.lesswrong.com/)
-   - [Can you get AGI from a Transformer?](https://www.lesswrong.com/posts/SkcM4hwgH3AP6iqjs/can-you-get-agi-from-a-transformer) by *Steven Byrnes*
-   - [Modern Transformers are AGI, and Human-Level](https://www.lesswrong.com/posts/gP8tvspKG79RqACTn/modern-transformers-are-agi-and-human-level) by *abramdemski*
-- [Transformer Explainer: LLM Transformer Model Visually Explained](https://poloclub.github.io/transformer-explainer/)
 
 # Courses
 

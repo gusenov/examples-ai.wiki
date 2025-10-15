@@ -1,5 +1,6 @@
 - [[ML|ML]]
 - [[Computer Vision|Computer Vision]]
+- [[OCR|OCR]]
 - [[NLP|NLP]]
 - [[LLM|LLM]]
 - [[SLM|SLM]]
@@ -10,8 +11,7 @@
 - [[Copilot|Copilot]]
 - [[Generative AI|Generative AI]]
 - [[Claude|Claude]]
-- [[Neural networks|Neural networks]]
-- [[OCR|OCR]]
+- [[AGI|AGI]]
 
 # [Key|core|essential] concepts, terminology, nomenclature
 
@@ -204,6 +204,12 @@
 - Хабр / [AGI математически невозможен, но хайп уже не остановить](https://habr.com/ru/companies/ruvds/articles/928170/)  *2025-07-28*
 - Хабр / [Крах ИИ: Почему нейросети не пережили свою первую зиму](https://habr.com/ru/articles/931486/)  *2025-07-28*
 - SecurityLab.ru / [Ваш ChatGPT — философский инвалид. Он не способен на прыжок за пределы системы](https://www.securitylab.ru/news/561845.php)  *29 июля, 2025*
+- Shazoo / [Лопнувший пузырь ИИ может утянуть за собой всю американскую экономику](https://shazoo.ru/2025/08/08/171320/lopnuvsii-puzyr-ii-mozet-utianut-za-soboi-vsiu-amerikanskuiu-ekonomiku)  *8 августа 2025*
+- GISMETEO / [Искусственный интеллект близок к кризису развития](https://www.gismeteo.ru/news/science/iskusstvennyj-intellekt-blizok-k-krizisu-razvitiya/)  *17 августа 2025*
+- iXBT / [GPT-5 разочаровал? Сэм Альтман признал, что пузырь искусственного интеллекта начинает лопаться](https://ixbt.games/news/2025/08/19/gpt-5-razocaroval-sem-altman-priznal-cto-puzyr-iskusstvennogo-intellekta-nacinaet-lopatsya.html)  *19 авг 2025*
+- dev.by / [3 причины, почему в последнее время много говорят про ИИ-пузырь](https://devby.io/news/3-prichiny-pochemu-v-poslednee-vremya-mnogo-govoryat-pro-ii-puzyr)  *27 августа 2025*
+- [Искусственный интеллект станет умным помощником, но пузырь скоро лопнет](https://lsm.kz/bor-ba-za-budushiye-ekosistemi)  *2 октября 2025*
+- [Сэм Альтман предупредил о возможном крахе индустрии ИИ](https://naked-science.ru/community/1119247)  *6 октября 2025*
 
 # Risks
 
@@ -214,6 +220,7 @@
 - Спорт-Экспресс / [Как нейросети вредят планете: вред ChatGPT для экологии](https://www.sport-express.net/zozh/hobby/reviews/kak-neyroseti-vredyat-planete-vred-chatgpt-dlya-ekologii-2320442/)  *23 апр 2025*
 - iXBT / [ИИ-угрозы оказались ближе, чем кажется: люди боятся не восстания машин, а алгоритмов](https://www.ixbt.com/news/2025/04/25/iiugrozy-okazalis-blizhe-chem-kazhetsja-ljudi-bojatsja-ne-vosstanija-mashin-a-algoritmov.html)  *25 апреля 2025*
    - *людей тревожат не гипотетические «восстания машин», а уже существующие проблемы — например, автоматизация рабочих мест или алгоритмическая предвзятость при приёме на работу*
+- [Человечеству предрекли вымирание из-за ИИ с высокой долей вероятности](https://tengrinews.kz/world_news/chelovechestvu-predrekli-vyimiranie-iz-za-ii-vyisokoy-doley-577051/)  *2 августа 2025*
 - The Guardian / [If Anyone Builds it, Everyone Dies review – how AI could kill us all](https://www.theguardian.com/books/2025/sep/22/if-anyone-builds-it-everyone-dies-review-how-ai-could-kill-us-all)  *22 Sep 2025*
 
 # Energy
@@ -238,6 +245,9 @@
 - [30-летняя соосновательница Scale AI Люси Го из США стала самой молодой в мире женщиной-миллиардером](https://www.zakon.kz/mir/6475343-samoy-molodoy-zhenshchinoymilliarderom-stala-osnovatelnitsa-iistartapa.html)  *26 апреля 2025*
 - CNews.ru / [Зарплаты ведущих инженеров и ученых в области ИИ-технологий уже сравнимы с гонорарами спортивных звезд](https://www.cnews.ru/news/top/2025-05-22_sredi_openaigoogle_i_xai_razgorelas)  *22 мая 2025*
 - dev.by / [Зарплаты ведущих ИИ-инженеров в OpenAI, Google сравнимы с гонорарами спортивных звёзд](https://devby.io/news/zarplaty-veduschih-ii-inzhenerov-v-openai-google-sravnimy-s-gonorarami-sportivnyh-zvyozd)  *6 июня 2025*
+- Хабр / [Зарплаты технических специалистов в стартапе Миры Мурати доходят до $500 000 в год](https://habr.com/ru/news/924152/)  *2 июл 2025*
+- Хабр / [Как заработать на ИИ: путь Люси Го — от программиста до миллиардера](https://habr.com/ru/companies/finam_broker/articles/937584/)  *15 авг 2025*
+- Forbes.ru / [Как экс-сотрудник Google стал самым молодым членом рейтинга 400 богатейших людей США](https://www.forbes.ru/milliardery/546338-kak-eks-sotrudnik-google-stal-samym-molodym-clenom-rejtinga-400-bogatejsij-ludej-ssa)  *25 сентября 2025*
 
 # Use cases, case studies
 
@@ -312,7 +322,9 @@
 - [Small Language Models Could Redefine The AI Race](https://www.forbes.com/sites/kolawolesamueladebayo/2025/02/21/small-language-models-could-redefine-the-ai-race/)  *2025/02/21*
 - SecurityLab.ru / [OpenAI предлагает план: как США могут выиграть гонку ИИ](https://www.securitylab.ru/news/557329.php)  *14 марта, 2025*
 - [Когда ИИ - главное оружие. Казахстан включается в мировую гонку](https://tengrinews.kz/progress/ii-glavnoe-orujie-kazahstan-vklyuchaetsya-mirovuyu-gonku-568258/)  *21 апреля 2025*
-- Forbes / [Ценовые войны в индустрии искусственного интеллекта и кто в них побеждает](https://www.forbes.ru/mneniya/535612-cenovye-vojny-v-industrii-iskusstvennogo-intellekta-i-kto-v-nih-pobezdaet)  *25 апреля 2025*
+- Forbes
+   - [Ценовые войны в индустрии искусственного интеллекта и кто в них побеждает](https://www.forbes.ru/mneniya/535612-cenovye-vojny-v-industrii-iskusstvennogo-intellekta-i-kto-v-nih-pobezdaet)  *25 апреля 2025*
+   - [The AI Race Is Now About Databases — Not Just Big Models](https://www.forbes.com/sites/kolawolesamueladebayo/2025/06/18/the-ai-race-is-now-about-databases---not-just-big-models/)  *Jun 18, 2025*
 - [Германия планирует прорыв в области развития ИИ](https://www.inform.kz/ru/germaniya-planiruetproriv-voblasti-razvitiya-ii-58d602)  *16 Июль 2025*
 - [Meta забрала лучших из OpenAI](https://www.linkedin.com/posts/nfactorial-school_meta-%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D0%BB%D0%B0-%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85-%D0%B8%D0%B7-openai-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9-ugcPost-7355565722577633281-DJAr/)  *2025-07-28*
 - ВФокусе Mail / [Эксперт назвал главную гонку будущего в сфере ИИ](https://vfokuse.mail.ru/article/ekspert-nazval-glavnuyu-gonku-buduschego-v-sfere-ii-67162445/)  *25 июля 2025*

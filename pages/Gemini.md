@@ -10,6 +10,7 @@
    - Хабр / [Gemini 2.5 Pro возглавил все ИИ-бенчмарки: Google возвращает корону технологического лидера](https://habr.com/ru/articles/901720/)
 - Google / [The Keyword](https://blog.google/) / [Gemini 2.5 Flash is now in preview](https://blog.google/products/gemini/gemini-2-5-flash-preview/)  *Apr 17, 2025*
 - 3ДНьюс / [Google отдаёт своему ИИ-боту Gemini более качественные данные, чем конкурентам](https://3dnews.ru/1122449/google-otdayot-svoemu-iibotu-gemini-bolee-kachestvennie-dannie-chem-konkurentam)  *07.05.2025*
+- 3ДНьюс / [Google Gemini научился выполнять задачи по расписанию](https://3dnews.ru/1124075/google-gemini-nauchilsya-vipolnyat-zadachi-po-raspisaniyu)  *07.06.2025*
 
 # Leaked
 
