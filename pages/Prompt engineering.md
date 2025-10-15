@@ -9,6 +9,7 @@
 - [langgptai/awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts)  *This repo includes Claude prompt curation to use Claude better.*
 - [friuns2/BlackFriday-GPTs-Prompts](https://github.com/friuns2/BlackFriday-GPTs-Prompts)  *List of free GPTs that doesn't require plus subscription*
    - [Jailbreaks Prompts](https://github.com/friuns2/BlackFriday-GPTs-Prompts/blob/main/Jailbreaks.md)
+- forklog / [Исследование: вежливость снижает точность ответов ИИ](https://forklog.com/news/ai/issledovanie-vezhlivost-snizhaet-tochnost-otvetov-ii)
 
 # Problems, open problems
 

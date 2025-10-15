@@ -10,6 +10,8 @@
 - [[Copilot|Copilot]]
 - [[Generative AI|Generative AI]]
 - [[Claude|Claude]]
+- [[Neural networks|Neural networks]]
+- [[OCR|OCR]]
 
 # [Key|core|essential] concepts, terminology, nomenclature
 

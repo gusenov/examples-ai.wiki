@@ -1,0 +1,2 @@
+- [A fantastic visual demonstration of CNNs (Convolutional Neural Networks) and how they work!](https://www.linkedin.com/posts/ginacostag_python-data-ai-activity-7271870777027710976-sjcV/)
+- [How CNNs Work?](https://www.linkedin.com/feed/update/urn:li:activity:7348656308360830976/)

@@ -47,6 +47,7 @@
    - [jaymody/picoGPT](https://github.com/jaymody/picoGPT)  *An unnecessarily tiny implementation of GPT-2 in NumPy.*
       - [This tutorial walks you through how to implement GPT from scratch in just 60 lines of numpy. You will then load the trained GPT model weights released by OpenAI into the implementation and generate some text.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-tutorial-walks-you-through-how-to-implement-activity-7229487287577784320-OUit/)
       - [GPT in 60 Lines of NumPy](https://jaykmody.com/blog/gpt-from-scratch/) by *Jay Mody*
+- Хабр / [Андрей Карпатый представил nanochat — проект полного цикла создания LLM всего за 100 долларов](https://habr.com/ru/news/956200/)
 
 # Evaluation, metrics, benchmarks
 

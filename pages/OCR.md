@@ -1,0 +1,1 @@
+- [Ollama-OCR—now available as a Python package](https://www.linkedin.com/feed/update/urn:li:activity:7284533714489933824/)
