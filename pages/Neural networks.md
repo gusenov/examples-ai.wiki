@@ -5,6 +5,8 @@
 
 - Мел / [Что такое «слоп» и «слоппер» — новые слова из мира нейросетей](https://mel.fm/gramotnost/chto-eto-znachit/6107328-chto-takoye-slop-i-slopper--novyye-slova-iz-mira-neyrosetey)
 
+# History, evolution
+
 # misc.
 
 - [implement Neural Networks entirely from scratch](https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_if-you-want-to-master-neural-networks-don-activity-7213497662262714368-imLv/)

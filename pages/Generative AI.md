@@ -1,6 +1,7 @@
 # misc.
 
 - [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide?tab=readme-ov-file#book-list-of-free-genai-courses)  *A one stop repository for generative AI research updates, interview resources, notebooks and much more!*
+- [Число пользователей генеративного ИИ в Китае достигло 515 млн человек](https://www.inform.kz/ru/chislo-polzovateley-generativnogo-ii-v-kitae-dostiglo-515-mln-chelovek-f5bd7b)  *20 Октябрь 2025*
 
 # Courses
 

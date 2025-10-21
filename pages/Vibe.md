@@ -28,3 +28,5 @@
 # Critique
 
 - [AI won’t build your startup for you](https://www.linkedin.com/posts/hectorterrero_ai-wont-build-your-startup-for-you-there-activity-7382729795773599744-mXwg/)
+- [I'm in Vibe Coding Hell](https://blog.boot.dev/education/vibe-coding-hell/)  *October 10, 2025*
+   - Хабр / [Ад туториалов сменился адом вайб-кодинга](https://habr.com/ru/companies/ruvds/articles/956412/)
