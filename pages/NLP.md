@@ -32,6 +32,7 @@
 - [Part-of-speech tagging](https://en.wikipedia.org/wiki/Part-of-speech_tagging)  *also called grammatical tagging is the process of marking up a word in a text (corpus) as corresponding to a particular part of speech, based on both its definition and its context.*
    - [Частеречная разметка](https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%82%D0%BA%D0%B0)  *этап автоматической обработки текста, задачей которого является определение части речи и грамматических характеристик слов в тексте (корпусе) с приписыванием им соответствующих тегов.*
 - [Latent space](https://en.wikipedia.org/wiki/Latent_space)  *latent feature space or embedding space, is an embedding of a set of items within a manifold in which items resembling each other are positioned closer to one another in the latent space.*
+- [Lexical Markup Framework](https://en.wikipedia.org/wiki/Lexical_Markup_Framework)  *is the ISO standard for natural language processing (NLP) and machine-readable dictionary (MRD) lexicons.*
 
 # Books
 
