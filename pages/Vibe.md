@@ -10,6 +10,8 @@
 - dev.by / [У технокомпаний новое требование к соискателям. Оно начинается на «вайб»](https://devby.io/news/u-tehnokompanii-novoe-trebovanie-k-soiskatelyam-ono-nachinaetsya-na-vaib)  *10 июня 2025*
 - SecurityLab.ru / [Вайб-кодинг: когда код пишется «на глаз» и это (почти) работает](https://www.securitylab.ru/news/560107.php)  *5 июня, 2025*
 - iXBT / [Вайб-кодинг: будущее программирования или временный тренд?](https://www.ixbt.com/live/sw/vayb-koding-buduschee-programmirovaniya-ili-vremennyy-trend.html)  *10 июня 2025*
+- Хабр / [50 оттенков вайб-кодинга](https://habr.com/ru/articles/962046/)
+- InfoWorld.com / [How to vibe code for free, or almost free](https://www.infoworld.com/article/4075825/how-to-vibe-code-for-free-or-almost-free.html)
 
 # What's next
 
@@ -30,3 +32,11 @@
 - [AI won’t build your startup for you](https://www.linkedin.com/posts/hectorterrero_ai-wont-build-your-startup-for-you-there-activity-7382729795773599744-mXwg/)
 - [I'm in Vibe Coding Hell](https://blog.boot.dev/education/vibe-coding-hell/)  *October 10, 2025*
    - Хабр / [Ад туториалов сменился адом вайб-кодинга](https://habr.com/ru/companies/ruvds/articles/956412/)
+
+# Evaluation, metrics, benchmarks
+
+- The New Stack / [New Open Source Tool from Angular Scores Vibe Code Quality](https://thenewstack.io/new-open-source-tool-from-angular-scores-vibe-code-quality/)
+
+# LOLZ
+
+- [boomer coding](https://www.linkedin.com/posts/javascript-developer_activity-7387781024405016576-4dUC/)
