@@ -25,6 +25,8 @@
 - [darrenburns/elia](https://github.com/darrenburns/elia?tab=readme-ov-file)  *A snappy, keyboard-centric terminal user interface for interacting with large language models. Chat with ChatGPT, Claude, Llama 3, Phi 3, Mistral, Gemma and more.*
 - [lya Sutskever has confirmed that LLMs scaling has plateaued.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_lya-sutskever-has-confirmed-that-llms-scaling-activity-7372600215268380672-q8bC/)
 - MIT Technology Review / [Large language models can do jaw-dropping things. But nobody knows exactly why.](https://www.technologyreview.com/2024/03/04/1089403/large-language-models-amazing-but-nobody-knows-why/)  *Despite all their runaway success, nobody knows exactly how—or why—large language models work. And that’s a problem.*
+- [Beyond Standard LLMs](https://magazine.sebastianraschka.com/p/beyond-standard-llms) by *Sebastian Raschka, PhD*
+   - Хабр / [Не только трансформеры: за пределами стандартных архитектур LLM](https://habr.com/ru/articles/964658/)
 
 # MCP (Model Context Protocol)
 

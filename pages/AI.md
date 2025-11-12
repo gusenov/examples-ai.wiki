@@ -59,6 +59,7 @@
    - Хабр / [Странная физика, которая дала жизнь искусственному интеллекту](https://habr.com/ru/companies/first/articles/923422/)
 - [You can have the most advanced AI model in the world, but if your data is garbage, your output will be too.](https://www.linkedin.com/feed/update/urn:li:activity:7363313941688545281/)
 - [6 frameworks to integrate AI into organizations!](https://www.linkedin.com/feed/update/urn:li:activity:7375747548692537344/)
+- MIT Technology Review / [Nobody knows how AI works](https://www.technologyreview.com/2024/03/05/1089449/nobody-knows-how-ai-works/) 
 
 # History
 
@@ -355,6 +356,7 @@
 
 - [Trying to keep up with AI News](https://www.linkedin.com/posts/ivett-%C3%B6rd%C3%B6g-03aa9035_ai-agi-llm-activity-7319979626426957825-DmkN/)
 - [Software engineers watching the AI bubble pop](https://www.linkedin.com/posts/javascript-developer_activity-7377250486476804096-fXQj/)
+- [Is this mushroom edible? Yes](https://www.linkedin.com/feed/update/urn:li:activity:7394224036077166593/)
 
 # Versus
 
