@@ -27,6 +27,7 @@
 - MIT Technology Review / [Large language models can do jaw-dropping things. But nobody knows exactly why.](https://www.technologyreview.com/2024/03/04/1089403/large-language-models-amazing-but-nobody-knows-why/)  *Despite all their runaway success, nobody knows exactly how—or why—large language models work. And that’s a problem.*
 - [Beyond Standard LLMs](https://magazine.sebastianraschka.com/p/beyond-standard-llms) by *Sebastian Raschka, PhD*
    - Хабр / [Не только трансформеры: за пределами стандартных архитектур LLM](https://habr.com/ru/articles/964658/)
+- Хабр / [Андрей Карпати объяснил, почему LLM — это другой тип разума, а не недочеловек](https://habr.com/ru/news/969124/)
 
 # MCP (Model Context Protocol)
 
@@ -80,3 +81,7 @@
 - YouTube / [Richard Sutton – Father of RL thinks LLMs are a dead end](https://www.youtube.com/watch?v=21EYKqUsPfg)
    - [Is AI engaged in high-dimensional curve fitting, or is it capable of causal reasoning?](https://www.linkedin.com/posts/yxjiang_richard-sutton-father-of-rl-thinks-llms-activity-7378104365867474944--Ht-/) by *Yexi Jiang*
 - iXBT / [Миф о «разуме» ИИ развеян: исследование учёных показало, что LLM не способны к настоящему логическому рассуждению](https://www.ixbt.com/news/2025/08/14/mif-o-razume-ii-razvejan-issledovanie-uchjonyh-pokazalo-chto-llm-ne-sposobny-k-nastojashemu-logicheskomu-rassuzhdeniju.html)  *14 августа 2025*
+
+# Jailbreak
+
+- iXBT / [«Поэтический джейлбрейк»: стихи оказались ключом к обходу ограничений больших языковых моделей](https://www.ixbt.com/news/2025/11/23/pojeticheskij-dzhejlbrejk-stihi-okazalis-kljuchom-k-obhodu-ogranichenij-bolshih-jazykovyh-modelej.html)

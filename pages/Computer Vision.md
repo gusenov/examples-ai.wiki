@@ -13,6 +13,8 @@
 - [Optimization Computer Vision](https://www.linkedin.com/feed/update/urn:li:activity:7254557413654102017/)
 - 3ДНьюс / [Tesla на автопилоте протаранила стену с изображением пустой дороги](https://3dnews.ru/1119836/tesla-na-avtopilote-protaranila-stenu-s-izobrageniem-pustoy-dorogi)
 - TowardsDataScience.com / [Gain a Better Understanding of Computer Vision: Dynamic SOLO (SOLOv2) with TensorFlow](https://towardsdatascience.com/dynamic-solo-solov2-with-tensorflow-for-better-understanding-computer-vision/)  *Want to master Instance Segmentation? [Pavel Timonin](https://www.linkedin.com/in/pavel-timonin-566170147/)'s debut article dives into Dynamic SOLO (SOLOv2) from scratch with TensorFlow, perfect for those with no high-performance GPU. Learn the intricate details of building cutting-edge Computer Vision models.*
+- [By the power of grayscale!](https://zserge.com/posts/grayskull/)
+   - Хабр / [Сила оттенков серого: компьютерное зрение с нуля](https://habr.com/ru/articles/965706/)
 
 # History, evolution
 
