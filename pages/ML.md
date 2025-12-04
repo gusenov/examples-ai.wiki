@@ -132,3 +132,11 @@
 
 - [𝐌𝐚𝐜𝐡𝐢𝐧𝐞 𝐋𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 Roadmap](https://www.linkedin.com/feed/update/urn:li:groupPost:7037632-7242864174127562752/)
 - [𝐌𝐚𝐜𝐡𝐢𝐧𝐞 𝐋𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐑𝐨𝐚𝐝𝐦𝐚𝐩 𝐭𝐨 𝐒𝐮𝐜𝐜𝐞𝐬𝐬](https://www.linkedin.com/feed/update/urn:li:groupPost:6773411-7280198484094308352/)
+
+# Evaluation, metrics, benchmarks
+
+- Wikipedia
+   - [Template:Machine learning evaluation metrics](https://en.wikipedia.org/wiki/Template:Machine_learning_evaluation_metrics)
+      - [Шаблон:Метрики оценки машинного обучения](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8_%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F)
+      - [Ranking (information retrieval)](https://en.wikipedia.org/wiki/Ranking_(information_retrieval))
+         - [Mean reciprocal rank](https://en.wikipedia.org/wiki/Mean_reciprocal_rank)
