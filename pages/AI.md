@@ -330,6 +330,8 @@
 - [Meta забрала лучших из OpenAI](https://www.linkedin.com/posts/nfactorial-school_meta-%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D0%BB%D0%B0-%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85-%D0%B8%D0%B7-openai-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9-ugcPost-7355565722577633281-DJAr/)  *2025-07-28*
 - ВФокусе Mail / [Эксперт назвал главную гонку будущего в сфере ИИ](https://vfokuse.mail.ru/article/ekspert-nazval-glavnuyu-gonku-buduschego-v-sfere-ii-67162445/)  *25 июля 2025*
 - dev.by / [Цукерберг: лучше «впустую потратить пару сотен миллиардов», чем не успеть создать сверхразум](https://devby.io/news/tsukerberg-luchshe-vpustuu-potratit-paru-soten-milliardov-chem-ne-uspet-sozdat-sverhrazum)  *19 сентября 2025*
+- [How Claude Reset the AI Race](https://nymag.com/intelligencer/article/how-claude-code-cowork-reset-the-ai-assistant-race.html)  *JAN. 14, 2026*
+- 3ДНьюс / [Глава Google DeepMind считает, что китайские разработчики ИИ-моделей отстают от американских лишь на несколько месяцев](https://3dnews.ru/1135358/glava-google-deepmind-schitaet-chto-kitayskie-razrabotchiki-iimodeley-otstayut-ot-amerikanskih-lish-na-neskolko-mesyatsev)  *16.01.2026*
 
 # Benchmarks
 

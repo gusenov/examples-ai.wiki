@@ -24,7 +24,10 @@
    - [ollama/ollama](https://github.com/ollama/ollama)  *Get up and running with Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.*
 - [darrenburns/elia](https://github.com/darrenburns/elia?tab=readme-ov-file)  *A snappy, keyboard-centric terminal user interface for interacting with large language models. Chat with ChatGPT, Claude, Llama 3, Phi 3, Mistral, Gemma and more.*
 - [lya Sutskever has confirmed that LLMs scaling has plateaued.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_lya-sutskever-has-confirmed-that-llms-scaling-activity-7372600215268380672-q8bC/)
-- MIT Technology Review / [Large language models can do jaw-dropping things. But nobody knows exactly why.](https://www.technologyreview.com/2024/03/04/1089403/large-language-models-amazing-but-nobody-knows-why/)  *Despite all their runaway success, nobody knows exactly how—or why—large language models work. And that’s a problem.*
+- MIT Technology Review
+   - [Large language models can do jaw-dropping things. But nobody knows exactly why.](https://www.technologyreview.com/2024/03/04/1089403/large-language-models-amazing-but-nobody-knows-why/)  *Despite all their runaway success, nobody knows exactly how—or why—large language models work. And that’s a problem.*
+   - [LLMs contain a LOT of parameters. But what’s a parameter?](https://www.technologyreview.com/2026/01/07/1130795/what-even-is-a-parameter/)
+      - [LinkedIn](https://www.linkedin.com/posts/mit-technology-review_llms-contain-a-lot-of-parameters-but-what-activity-7414686767867473920-AmFt/)
 - [Beyond Standard LLMs](https://magazine.sebastianraschka.com/p/beyond-standard-llms) by *Sebastian Raschka, PhD*
    - Хабр / [Не только трансформеры: за пределами стандартных архитектур LLM](https://habr.com/ru/articles/964658/)
 - Хабр / [Андрей Карпати объяснил, почему LLM — это другой тип разума, а не недочеловек](https://habr.com/ru/news/969124/)
