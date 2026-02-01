@@ -13,3 +13,7 @@
 # Curriculum, roadmaps
 
 - [The Generative AI Learning Roadmap](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7336608528444403712-zY7k/)
+
+# Interview Prep
+
+- Хабр / [Книга: «System Design. Подготовка к сложному интервью по GenAI»](https://habr.com/ru/companies/piter/articles/987404/)

@@ -71,6 +71,8 @@
 # Today
 
 - Хабр / [Искусственный интеллект в 2025 году: что происходит на самом деле и куда мы идем](https://habr.com/ru/articles/902602/)  *22 апр 2025*
+- YouTube / [State of AI in 2026: LLMs, Coding, Scaling Laws, China, Agents, GPUs, AGI](https://www.youtube.com/watch?v=EV7WhVT270Q)  *Lex Fridman Podcast #490*
+   - [Lex Fridman](https://www.linkedin.com/posts/lexfridman_heres-my-conversation-all-about-ai-in-2026-share-7423501772209594368-G-LT/)
 
 # What's next
 

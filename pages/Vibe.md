@@ -12,6 +12,7 @@
 - iXBT / [Вайб-кодинг: будущее программирования или временный тренд?](https://www.ixbt.com/live/sw/vayb-koding-buduschee-programmirovaniya-ili-vremennyy-trend.html)  *10 июня 2025*
 - Хабр / [50 оттенков вайб-кодинга](https://habr.com/ru/articles/962046/)
 - InfoWorld.com / [How to vibe code for free, or almost free](https://www.infoworld.com/article/4075825/how-to-vibe-code-for-free-or-almost-free.html)
+- журнал «Код» / [Вайб-кодинг для джунов: как создавать проекты с помощью ИИ](https://thecode.media/vajb-koding-novichkam-nachat/)
 
 # What's next
 
@@ -22,6 +23,8 @@
 
 - DeepLearning.AI / [Vibe Coding 101 with Replit](https://www.deeplearning.ai/short-courses/vibe-coding-101-with-replit/)
    - [Andrew Ng](https://www.linkedin.com/posts/andrewyng_new-short-course-vibe-coding-101-with-replit-activity-7310695523533885440-do3O/)
+- Stepik
+   - [Полное руководство по Claude Code — вайбкодинг с нуля](https://stepik.org/course/271176/promo)
 
 # Monetization
 

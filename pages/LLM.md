@@ -31,6 +31,7 @@
 - [Beyond Standard LLMs](https://magazine.sebastianraschka.com/p/beyond-standard-llms) by *Sebastian Raschka, PhD*
    - Хабр / [Не только трансформеры: за пределами стандартных архитектур LLM](https://habr.com/ru/articles/964658/)
 - Хабр / [Андрей Карпати объяснил, почему LLM — это другой тип разума, а не недочеловек](https://habr.com/ru/news/969124/)
+- [microsoft/BitNet](https://github.com/microsoft/BitNet)  *Official inference framework for 1-bit LLMs*
 
 # MCP (Model Context Protocol)
 
