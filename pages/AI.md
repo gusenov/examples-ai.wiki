@@ -60,6 +60,7 @@
 - [You can have the most advanced AI model in the world, but if your data is garbage, your output will be too.](https://www.linkedin.com/feed/update/urn:li:activity:7363313941688545281/)
 - [6 frameworks to integrate AI into organizations!](https://www.linkedin.com/feed/update/urn:li:activity:7375747548692537344/)
 - MIT Technology Review / [Nobody knows how AI works](https://www.technologyreview.com/2024/03/05/1089449/nobody-knows-how-ai-works/) 
+- [r/ThinkingDeeplyAI](https://www.reddit.com/r/ThinkingDeeplyAI/)  *A subreddit for AI professionals, researchers, and enthusiasts to explore the deeper questions / use cases of artificial intelligence.*
 
 # History
 
