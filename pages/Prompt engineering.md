@@ -23,3 +23,7 @@
 
 - [Write the damn code](https://antonz.org/write-code/)
    - *[You are a software engineer. Don't become a prompt refiner.](https://www.linkedin.com/posts/nalgeon_write-the-damn-code-activity-7377288808641372160-xvPm/)*
+
+# GitHub
+
+- [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)  *FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models*
