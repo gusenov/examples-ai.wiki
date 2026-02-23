@@ -369,3 +369,7 @@
 # Versus
 
 - [LLM vs Generative AI vs AI Agents vs Agentic AI](https://www.linkedin.com/posts/pramod-data_llm-large-language-model-focused-on-activity-7376837824383344640-Zt4k/)
+
+# GitHub
+
+- [sipeed/picoclaw](https://github.com/sipeed/picoclaw)  *Ultra-Efficient AI Assistant in Go*
