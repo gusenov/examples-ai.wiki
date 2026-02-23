@@ -1,3 +1,8 @@
+# Curriculum, roadmaps
+
+- roadmap.sh / [Claude Code](https://roadmap.sh/claude-code)
+   - The New Stack / [Claude Code comes to Roadmap](https://thenewstack.io/claude-code-comes-to-roadmap-openclaw-loses-its-head-and-ai-workslop/)
+
 # misc.
 
 - [A Guide to Claude Code 2.0 and getting better at using coding agents](https://sankalp.bearblog.dev/my-experience-with-claude-code-20-and-how-to-get-better-at-using-coding-agents/)

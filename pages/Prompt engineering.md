@@ -1,3 +1,7 @@
+# Curriculum, roadmaps
+
+- [roadmap.sh/prompt-engineering](https://roadmap.sh/prompt-engineering)
+
 # misc.
 
 - SIGPLAN Blog / [Prompts are Programs](https://blog.sigplan.org/2024/10/22/prompts-are-programs/)

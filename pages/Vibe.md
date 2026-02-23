@@ -1,3 +1,7 @@
+# Curriculum, roadmaps
+
+- [roadmap.sh/vibe-coding](https://roadmap.sh/vibe-coding)
+
 # misc.
 
 - MIT Technology Review / [What is vibe coding, exactly?](https://www.technologyreview.com/2025/04/16/1115135/what-is-vibe-coding-exactly/)
