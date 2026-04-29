@@ -17,6 +17,7 @@
 - Хабр / [50 оттенков вайб-кодинга](https://habr.com/ru/articles/962046/)
 - InfoWorld.com / [How to vibe code for free, or almost free](https://www.infoworld.com/article/4075825/how-to-vibe-code-for-free-or-almost-free.html)
 - журнал «Код» / [Вайб-кодинг для джунов: как создавать проекты с помощью ИИ](https://thecode.media/vajb-koding-novichkam-nachat/)
+- [Build the “bicycle” version first. Validate the market.](https://www.linkedin.com/posts/julianaradvila01_vibecoding-ai-productmarketfit-share-7454115989241192448-UsZ1)
 
 # What's next
 
