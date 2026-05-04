@@ -1,0 +1,4 @@
+- Claude / [Connectors](https://claude.ai/settings/connectors) / GitHub Integration
+- GitHub / [Fine-grained personal access tokens](https://github.com/settings/personal-access-tokens)
+- GitHub / install the [Claude GitHub App](https://github.com/apps/claude) for repository
+- Claude / [Usage](https://claude.ai/settings/usage)
