@@ -12,6 +12,7 @@
 - [[Generative AI|Generative AI]]
 - [[Claude|Claude]]
 - [[AGI|AGI]]
+- [[Agent]]
 
 # [Key|core|essential] concepts, terminology, nomenclature
 
