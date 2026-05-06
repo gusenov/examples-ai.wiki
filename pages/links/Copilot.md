@@ -1,1 +1,2 @@
 - The GitHub Blog / [5 tips for writing better custom instructions for Copilot](https://github.blog/ai-and-ml/github-copilot/5-tips-for-writing-better-custom-instructions-for-copilot/)
+- [r/GithubCopilot](https://www.reddit.com/r/GithubCopilot/)
