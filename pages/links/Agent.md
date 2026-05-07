@@ -85,6 +85,7 @@
 - The Verge / [Former Android leaders are building an ‘operating system for AI agents’](https://www.theverge.com/2024/11/27/24307525/android-leaders-dev-agents-ai-agent-operating-system-startup)  *Nov 27, 2024*
 - [Learn Harness Engineering](https://walkinglabs.github.io/learn-harness-engineering/en/)
    - [GitHub](https://github.com/walkinglabs/learn-harness-engineering)
+- [OpenClaw — Personal AI Assistant](https://openclaw.ai/)
 
 # Monetization
 
