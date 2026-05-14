@@ -62,6 +62,7 @@
 - [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)  *is an area of machine learning concerned with how intelligent agents ought to take actions in an environment in order to maximize the notion of cumulative reward.*
 - [Synthetic data](https://en.wikipedia.org/wiki/Synthetic_data)  *is information that's artificially generated rather than produced by real-world events.*
 - [Neural scaling law](https://en.wikipedia.org/wiki/Neural_scaling_law)  *is a scaling law relating parameters of a family of neural networks.*
+- [List of datasets for machine-learning research](https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research)
 
 # Math
 
