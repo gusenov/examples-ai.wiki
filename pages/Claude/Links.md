@@ -12,6 +12,7 @@
    - [Claude Code](https://claude.com/product/claude-code)
       - [Claude Code Docs](https://code.claude.com/docs/)
          - [Extend Claude with skills](https://code.claude.com/docs/en/skills)
+   - [Partner Skills Directory](https://claude.com/connectors) - View skills from various partners such as Asana, Atlassian, Canva, Figma, Sentry, Zapier, and more
 - YouTube
    - [Anthropic](https://www.youtube.com/@anthropic-ai)
       - [Courses](https://www.youtube.com/@anthropic-ai/courses)

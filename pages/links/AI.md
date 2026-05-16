@@ -6,11 +6,9 @@
 - [[SLM|SLM]]
 - [[Prompt engineering|Prompt engineering]]
 - [[Vibe|Vibe]]
-- [[Gemini|Gemini]]
 - [[ChatGPT|ChatGPT]]
 - [[Copilot|Copilot]]
 - [[Generative AI|Generative AI]]
-- [[Claude|Claude]]
 - [[AGI|AGI]]
 - [[Agent]]
 

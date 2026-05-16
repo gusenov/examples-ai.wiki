@@ -5,4 +5,5 @@ https://github.com/google-github-actions/run-gemini-cli/blob/v0.1.22/README.md#q
 (skipping the /setup-github step) to complete setup.
 
 - [Get a Gemini API Key](https://aistudio.google.com/apikey)
-- [Add it as a GitHub Secret](https://github.com/gusenov/trading_bot_rs/settings/secrets/actions)
+- Add it as a GitHub Secret
+   - `https://github.com/YOUR_USER/YOUR_REPO/settings/secrets/actions`
