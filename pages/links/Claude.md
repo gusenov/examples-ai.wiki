@@ -1,3 +1,23 @@
+# Official
+
+- [Claude](https://claude.com/)
+   - [Blog](https://claude.com/blog)
+      - [A complete guide to building skills for Claude](https://claude.com/blog/complete-guide-to-building-skills-for-claude)
+         - [PDF](https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf)
+            - [r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/comments/1r3hr40/anthropic_released_32_page_detailed_guide_on/)
+   - [Claude Support](https://support.claude.com/en/)
+      - [Claude](https://support.claude.com/en/collections/4078531-claude)
+         - [Features and capabilities](https://support.claude.com/en/collections/18031719-features-and-capabilities)
+            - [How to create custom Skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
+   - [Claude Code](https://claude.com/product/claude-code)
+      - [Claude Code Docs](https://code.claude.com/docs/)
+         - [Extend Claude with skills](https://code.claude.com/docs/en/skills)
+- YouTube
+   - [Anthropic](https://www.youtube.com/@anthropic-ai)
+      - [Courses](https://www.youtube.com/@anthropic-ai/courses)
+         - [AI Fluency Course](https://www.youtube.com/playlist?list=PLf2m23nhTg1NjL3-jL3s0qZCYzO07ZQPv)
+      - [Creating custom Skills with Claude](https://www.youtube.com/watch?v=kS1MJFZWMq4)
+
 # Curriculum, roadmaps
 
 - roadmap.sh / [Claude Code](https://roadmap.sh/claude-code)
