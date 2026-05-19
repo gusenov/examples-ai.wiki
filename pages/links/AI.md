@@ -356,6 +356,7 @@
 # Papers
 
 - [Top AI papers you should read](https://www.linkedin.com/posts/aishwarya-srinivasan_if-youre-an-ai-professional-these-are-10-activity-7355262864573554688-zYtB/)
+- [A handful of research papers shaped the entire AI landscape we see today.](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-share-7450207576509665280-yI93/)
 
 # Device
 
