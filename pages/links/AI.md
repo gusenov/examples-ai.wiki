@@ -61,6 +61,7 @@
 - MIT Technology Review / [Nobody knows how AI works](https://www.technologyreview.com/2024/03/05/1089449/nobody-knows-how-ai-works/) 
 - [r/ThinkingDeeplyAI](https://www.reddit.com/r/ThinkingDeeplyAI/)  *A subreddit for AI professionals, researchers, and enthusiasts to explore the deeper questions / use cases of artificial intelligence.*
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Artificial Intelligence](https://www.youtube.com/playlist?list=PL0vfts4VzfNgNVZIPX7VIS4w2dhuwCXbN)
+- «Код» — журнал «Яндекс Практикума» / [Как пользоваться Hugging Face: инструкция и 9 топовых библиотек](https://thecode.media/hugging-face-kak-polzovatsya/)
 
 # History
 
