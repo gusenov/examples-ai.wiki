@@ -48,3 +48,4 @@
 # LOLZ
 
 - [boomer coding](https://www.linkedin.com/posts/javascript-developer_activity-7387781024405016576-4dUC/)
+- [𝗩𝗶𝗯𝗲 𝗖𝗼𝗱𝗶𝗻𝗴 𝗖𝗹𝗲𝗮𝗻𝘂𝗽 𝗦𝗽𝗲𝗰𝗶𝗮𝗹𝗶𝘀𝘁](https://www.linkedin.com/posts/ai-vibecoding-softwareengineering-share-7452279985316192256-5xF5/)
