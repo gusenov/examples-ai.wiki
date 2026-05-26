@@ -191,16 +191,13 @@
 - [AI: great expectations](https://people.csail.mit.edu/brooks/idocs/AI_hype_1988.pdf) by *Rodney Brooks*  (MAR 28 1988)
    - *"Every so often a new AI development comes along and great excitement ensues as people stumble over themselves convinced that the key to intelligence has been unlocked." Me writing about AI overhype 37+ years ago. Old dogs, old tricks. Yes, I did look like that.*
    - [A must-read for everyone involved in AI.](https://www.linkedin.com/posts/yann-lecun_aihype1988pdf-activity-7342872130516119553-JO8z/) *(Yann LeCun)*
-- CNews / [Британский макроэкономист: ИИ бесполезен, это пузырь, который сильно напоминает доткомы, и последствия будут такими же](https://www.cnews.ru/news/top/2024-07-15_hajp_vokrug_ii_chrevat_krahom)  *16 Июля 2024*
 - iXBT / [Искусственный интеллект – всего лишь иллюзия? Исследование Apple ставит под сомнение способности искусственного интеллекта](https://www.ixbt.com/live/science/iskusstvennyy-intellekt-vsego-lish-illyuziya-issledovanie-apple-stavit-pod-somnenie-sposobnosti-iskusstvennogo-intellekta.html)  *20 октября 2024*
-- dev.by / [СЕО «китайского Google»: ИИ-пузырь сметёт 99% игроков](https://devby.io/news/seo-kitaiskogo-google-ii-puzyr-smetyot-99-igrokov)  *22 октября 2024*
 - MIT Technology Review / [Introducing: the AI Hype Index](https://www.technologyreview.com/2024/10/23/1105192/ai-hype-index-nov-dec-2024/)  *October 23, 2024*
 - [Тест Толкина против Тьюринга: Может ли ИИ создать свой Средиземье?](https://www.securitylab.ru/news/553494.php)  *30 октября, 2024*
 - iXBT / [Кризис достоверности в искусственном интеллекте: OpenAI показала, что LLM выдают ложные ответы в 60% случаев](https://www.ixbt.com/news/2024/11/03/openai-llm-60.html)  *03 ноября 2024*
 - iPhones.ru / [Илон Маск заявил, что ИИ стало невозможно обучать новой информации. Её просто не осталось в интернете](https://www.iphones.ru/iNotes/ilon-mask-zayavil-chto-ii-stalo-nevozmozhno-obuchat-novoy-informacii-eyo-prosto-ne-ostalos-v-internete)  *9 января 2025*
 - Naked-Science.ru / [Технологическая сингулярность отменяется? Закончились данные для обучения ИИ](https://naked-science.ru/community/1023089)  *12 января 2025*
 - SecurityLab.ru / [$500 млрд на ветер: почему ИИ никогда не сможет чувствовать как человек](https://www.securitylab.ru/news/555840.php)  *27 января, 2025*
-- ProFinance.Ru / [Рэй Далио предупреждает, что «пузырь» ИИ на Уолл-стрит напоминает эксцессы доткомов](https://www.profinance.ru/news2/2025/01/28/cev0-rej-dalio-preduprezhdaet-chto-puzyr-ii-na-uoll-strit-napominaet-ekstsessy-dotkom.html)  *28.01.2025*
 - [Нейросети не заменят людей, потому что искусственного интеллекта не существует, - глава Take-Two](https://www.unian.net/games/vladelec-rockstar-utverzhdaet-chto-neyroseti-ne-zamenyat-lyudey-v-razrabotke-igr-12909294.html)  *07.02.25*
    - *"Машины не учатся. Это просто убедительный способ объяснить людям то, что похоже на магию", - Штраус Зельник.*
 - 3ДНьюс / [Специалисты по ИИ решили, что современный ИИ — «зазубренный», потому что туповатый](https://3dnews.ru/1124128/spetsialisti-po-ii-reshili-chto-sovremenniy-ii-zazubrenniy-potomu-chto-tupovatiy)  *08.06.2025*
@@ -209,12 +206,19 @@
 - Хабр / [AGI математически невозможен, но хайп уже не остановить](https://habr.com/ru/companies/ruvds/articles/928170/)  *2025-07-28*
 - Хабр / [Крах ИИ: Почему нейросети не пережили свою первую зиму](https://habr.com/ru/articles/931486/)  *2025-07-28*
 - SecurityLab.ru / [Ваш ChatGPT — философский инвалид. Он не способен на прыжок за пределы системы](https://www.securitylab.ru/news/561845.php)  *29 июля, 2025*
-- Shazoo / [Лопнувший пузырь ИИ может утянуть за собой всю американскую экономику](https://shazoo.ru/2025/08/08/171320/lopnuvsii-puzyr-ii-mozet-utianut-za-soboi-vsiu-amerikanskuiu-ekonomiku)  *8 августа 2025*
 - GISMETEO / [Искусственный интеллект близок к кризису развития](https://www.gismeteo.ru/news/science/iskusstvennyj-intellekt-blizok-k-krizisu-razvitiya/)  *17 августа 2025*
+- [Сэм Альтман предупредил о возможном крахе индустрии ИИ](https://naked-science.ru/community/1119247)  *6 октября 2025*
+
+# 🫧
+
+- CNews / [Британский макроэкономист: ИИ бесполезен, это пузырь, который сильно напоминает доткомы, и последствия будут такими же](https://www.cnews.ru/news/top/2024-07-15_hajp_vokrug_ii_chrevat_krahom)  *16 Июля 2024*
+- dev.by / [СЕО «китайского Google»: ИИ-пузырь сметёт 99% игроков](https://devby.io/news/seo-kitaiskogo-google-ii-puzyr-smetyot-99-igrokov)  *22 октября 2024*
+- ProFinance.Ru / [Рэй Далио предупреждает, что «пузырь» ИИ на Уолл-стрит напоминает эксцессы доткомов](https://www.profinance.ru/news2/2025/01/28/cev0-rej-dalio-preduprezhdaet-chto-puzyr-ii-na-uoll-strit-napominaet-ekstsessy-dotkom.html)  *28.01.2025*
+- Shazoo / [Лопнувший пузырь ИИ может утянуть за собой всю американскую экономику](https://shazoo.ru/2025/08/08/171320/lopnuvsii-puzyr-ii-mozet-utianut-za-soboi-vsiu-amerikanskuiu-ekonomiku)  *8 августа 2025*
 - iXBT / [GPT-5 разочаровал? Сэм Альтман признал, что пузырь искусственного интеллекта начинает лопаться](https://ixbt.games/news/2025/08/19/gpt-5-razocaroval-sem-altman-priznal-cto-puzyr-iskusstvennogo-intellekta-nacinaet-lopatsya.html)  *19 авг 2025*
 - dev.by / [3 причины, почему в последнее время много говорят про ИИ-пузырь](https://devby.io/news/3-prichiny-pochemu-v-poslednee-vremya-mnogo-govoryat-pro-ii-puzyr)  *27 августа 2025*
 - [Искусственный интеллект станет умным помощником, но пузырь скоро лопнет](https://lsm.kz/bor-ba-za-budushiye-ekosistemi)  *2 октября 2025*
-- [Сэм Альтман предупредил о возможном крахе индустрии ИИ](https://naked-science.ru/community/1119247)  *6 октября 2025*
+- Т—Ж / [Как искусственный интеллект стал главным рынком десятилетия — и почему его считают пузырем](https://t-j.ru/video-articles-ai-bubble/)  *25.05.26*
 
 # Risks
 
