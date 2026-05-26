@@ -368,6 +368,7 @@
 - [Trying to keep up with AI News](https://www.linkedin.com/posts/ivett-%C3%B6rd%C3%B6g-03aa9035_ai-agi-llm-activity-7319979626426957825-DmkN/)
 - [Software engineers watching the AI bubble pop](https://www.linkedin.com/posts/javascript-developer_activity-7377250486476804096-fXQj/)
 - [Is this mushroom edible? Yes](https://www.linkedin.com/feed/update/urn:li:activity:7394224036077166593/)
+- [Everyone is going to make their own apps with AI](https://www.linkedin.com/posts/share-7462881812256772097-wFM4/)
 
 # Versus
 
