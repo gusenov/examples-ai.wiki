@@ -32,6 +32,9 @@
    - Хабр / [Не только трансформеры: за пределами стандартных архитектур LLM](https://habr.com/ru/articles/964658/)
 - Хабр / [Андрей Карпати объяснил, почему LLM — это другой тип разума, а не недочеловек](https://habr.com/ru/news/969124/)
 - [microsoft/BitNet](https://github.com/microsoft/BitNet)  *Official inference framework for 1-bit LLMs*
+- reddit
+   - [r/LocalLLM](https://www.reddit.com/r/LocalLLM/)
+   - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/)
 
 # MCP (Model Context Protocol)
 
@@ -89,3 +92,7 @@
 # Jailbreak
 
 - iXBT / [«Поэтический джейлбрейк»: стихи оказались ключом к обходу ограничений больших языковых моделей](https://www.ixbt.com/news/2025/11/23/pojeticheskij-dzhejlbrejk-stihi-okazalis-kljuchom-k-obhodu-ogranichenij-bolshih-jazykovyh-modelej.html)
+
+# LangChain
+
+- [r/LangChain](https://www.reddit.com/r/LangChain/)

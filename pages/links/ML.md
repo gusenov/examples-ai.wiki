@@ -43,6 +43,13 @@
 - Ведомости.Технологии и инновации / [Как обучить модели машинного обучения быстро и просто](https://www.vedomosti.ru/technologies/outlook/columns/2024/12/10/1077862-obuchit-modeli-obucheniya)  *10 декабря 2024*
 - freeCodeCamp.org
    - [Learn ml5.js for Machine Learning in JavaScript](https://www.freecodecamp.org/news/learn-ml5js-for-machine-learning-in-javascript/)  *ml5.js is a JavaScript machine learning library that lets you access ML models right in the browser. You can also use it to train neural networks in the browser.*
+- reddit
+   - [r/learnmachinelearning](https://www.reddit.com/r/learnmachinelearning/)
+   - [r/MachineLearning](https://www.reddit.com/r/MachineLearning/)
+   - [r/MLQuestions](https://www.reddit.com/r/MLQuestions/)
+   - [r/ResearchML](https://www.reddit.com/r/ResearchML/)
+   - [r/machinelearningnews](https://www.reddit.com/r/machinelearningnews/)
+   - [r/mlscaling](https://www.reddit.com/r/mlscaling/)
 
 # GitHub
 
@@ -148,3 +155,7 @@
 # Interview Prep
 
 - YouTube / [Hello Interview - SWE Interview Preparation](https://www.youtube.com/@hello_interview/) / [ML System Design Walkthroughs](https://www.youtube.com/playlist?list=PL5q3E8eRUieVx_cUnx-pFiIi4b04RvKgB)
+
+# Monetization
+
+- [r/MachineLearningJobs](https://www.reddit.com/r/MachineLearningJobs/)

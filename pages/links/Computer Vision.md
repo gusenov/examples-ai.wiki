@@ -16,6 +16,7 @@
 - [By the power of grayscale!](https://zserge.com/posts/grayskull/)
    - Хабр / [Сила оттенков серого: компьютерное зрение с нуля](https://habr.com/ru/articles/965706/)
 - Хабр / [Реализуем компьютерное зрение на практике](https://habr.com/ru/companies/otus/articles/968010/)
+- [r/computervision](https://www.reddit.com/r/computervision/)
 
 # History, evolution
 

@@ -1,3 +1,6 @@
+# misc.
+
+- [r/LanguageTechnology](https://www.reddit.com/r/LanguageTechnology/)
 - Хабр / [Векторизация текста в NLP: от слов к числам](https://habr.com/ru/companies/skillfactory/articles/878112/)
 
 # History

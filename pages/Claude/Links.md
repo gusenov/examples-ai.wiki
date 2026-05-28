@@ -33,6 +33,8 @@
    - Хабр / [Claude Code: практический гайд по настройке, автоматизации и работе с контекстом](https://habr.com/ru/articles/987094/)
 - [Claude Design](https://claude.ai/design)
    - Хабр / [Вышел Claude Design: новый ИИ-инструмент для прототипов, презентаций и лендингов, внутри Opus 4.7](https://habr.com/ru/companies/bothub/news/1024790/)
+- [r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/)
+- freeCodeCamp.org / [How to Build a Software Factory with Claude Code: From Vibe Coding to Agentic Development](https://www.freecodecamp.org/news/how-to-build-software-factory-with-claude-code/)
 
 # From scratch, reinventing a wheel
 

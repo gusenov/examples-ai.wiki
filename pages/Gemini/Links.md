@@ -1,6 +1,9 @@
 # misc.
 
-- [r/GeminiAI](https://www.reddit.com/r/GeminiAI/)
+- reddit
+   - [r/GeminiAI](https://www.reddit.com/r/GeminiAI/)
+   - [r/GeminiCLI](https://www.reddit.com/r/GeminiCLI/)
+   - [r/Bard](https://www.reddit.com/r/Bard/)
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)  *An open-source AI agent that brings the power of Gemini directly into your terminal.*
 - WIRED / [Google’s Gemini Is the Real Start of the Generative AI Boom](https://www.wired.com/story/google-gemini-generative-ai-boom/)  *DEC 7, 2023*
 - YouTube / @Fireship / [Google has the best AI now, but there's a problem...](https://www.youtube.com/watch?v=xPA0LFzUDiE)  *Feb 24, 2024*
@@ -11,7 +14,6 @@
 - Google / [The Keyword](https://blog.google/) / [Gemini 2.5 Flash is now in preview](https://blog.google/products/gemini/gemini-2-5-flash-preview/)  *Apr 17, 2025*
 - 3ДНьюс / [Google отдаёт своему ИИ-боту Gemini более качественные данные, чем конкурентам](https://3dnews.ru/1122449/google-otdayot-svoemu-iibotu-gemini-bolee-kachestvennie-dannie-chem-konkurentam)  *07.05.2025*
 - 3ДНьюс / [Google Gemini научился выполнять задачи по расписанию](https://3dnews.ru/1124075/google-gemini-nauchilsya-vipolnyat-zadachi-po-raspisaniyu)  *07.06.2025*
-- [r/GeminiCLI](https://www.reddit.com/r/GeminiCLI/)
 - [google-github-actions/run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli)
 
 # Leaked

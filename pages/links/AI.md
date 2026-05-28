@@ -11,6 +11,7 @@
 - [[Generative AI|Generative AI]]
 - [[AGI|AGI]]
 - [[Agent]]
+- [[Grok|Grok]]
 
 # [Key|core|essential] concepts, terminology, nomenclature
 
@@ -62,6 +63,9 @@
 - [r/ThinkingDeeplyAI](https://www.reddit.com/r/ThinkingDeeplyAI/)  *A subreddit for AI professionals, researchers, and enthusiasts to explore the deeper questions / use cases of artificial intelligence.*
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Artificial Intelligence](https://www.youtube.com/playlist?list=PL0vfts4VzfNgNVZIPX7VIS4w2dhuwCXbN)
 - «Код» — журнал «Яндекс Практикума» / [Как пользоваться Hugging Face: инструкция и 9 топовых библиотек](https://thecode.media/hugging-face-kak-polzovatsya/)
+- reddit
+   - [r/ArtificialInteligence](https://www.reddit.com/r/ArtificialInteligence/)
+   - [r/artificial](https://www.reddit.com/r/artificial/)
 
 # History
 
