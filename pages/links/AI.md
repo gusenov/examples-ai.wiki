@@ -66,6 +66,8 @@
 - reddit
    - [r/ArtificialInteligence](https://www.reddit.com/r/ArtificialInteligence/)
    - [r/artificial](https://www.reddit.com/r/artificial/)
+- [A 26-year-old iMac just ran an AI model locally with zero internet, no cloud. No subscription. No data center connection.](https://www.linkedin.com/feed/update/urn:li:share:7467807379376611328/)
+   - [If a 1999 machine can run local AI inference today, imagine what your factory floor, greenhouse, or production line can do with modern hardware.](https://www.linkedin.com/feed/update/urn:li:groupPost:7037632-7467932511344599041/)
 
 # History
 
