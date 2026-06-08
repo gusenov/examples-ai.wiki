@@ -191,6 +191,7 @@
 # Courses
 
 - HuggingFace.com / [Learn](https://huggingface.co/learn) / [Open-Source AI Cookbook](https://huggingface.co/learn/cookbook/)
+- nFactorial School / [AI for Work](https://courses.nfactorial.school/genai)  *Станьте дирижером Claude, n8n и 30+ ИИ-инструментов за 4 недели*
 
 # Critique
 

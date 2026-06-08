@@ -30,6 +30,7 @@
    - [Andrew Ng](https://www.linkedin.com/posts/andrewyng_new-short-course-vibe-coding-101-with-replit-activity-7310695523533885440-do3O/)
 - Stepik
    - [Полное руководство по Claude Code — вайбкодинг с нуля](https://stepik.org/course/271176/promo)
+- nFactorial School / [n! Teens](https://courses.nfactorial.school/teens)  *Офлайн летний лагерь в Алматы для подростков 11–16 лет: vibe coding на Lovable, своё AI-приложение или игра и Demo Day за 2 недели.*
 
 # Monetization
 
