@@ -215,6 +215,7 @@
 - SecurityLab.ru / [Ваш ChatGPT — философский инвалид. Он не способен на прыжок за пределы системы](https://www.securitylab.ru/news/561845.php)  *29 июля, 2025*
 - GISMETEO / [Искусственный интеллект близок к кризису развития](https://www.gismeteo.ru/news/science/iskusstvennyj-intellekt-blizok-k-krizisu-razvitiya/)  *17 августа 2025*
 - [Сэм Альтман предупредил о возможном крахе индустрии ИИ](https://naked-science.ru/community/1119247)  *6 октября 2025*
+- Naked Science / [Более 150 математиков призвали правительства не верить ажиотажу вокруг искусственного интеллекта](https://naked-science.ru/community/1193640)  *10 июня 2026*
 
 # 🫧
 
