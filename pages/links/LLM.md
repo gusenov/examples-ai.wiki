@@ -93,6 +93,7 @@
 # Jailbreak
 
 - iXBT / [«Поэтический джейлбрейк»: стихи оказались ключом к обходу ограничений больших языковых моделей](https://www.ixbt.com/news/2025/11/23/pojeticheskij-dzhejlbrejk-stihi-okazalis-kljuchom-k-obhodu-ogranichenij-bolshih-jazykovyh-modelej.html)
+- [«Идеальной защиты от джейлбрейка сегодня не существует»](https://www.linkedin.com/posts/anthropic-%D0%BF%D1%80%D0%B8%D1%88%D0%BB%D0%BE%D1%81%D1%8C-%D0%BE%D1%82%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-fable-share-7472171466067849217-PU12/)
 
 # LangChain
 
