@@ -61,7 +61,11 @@
 - [6 frameworks to integrate AI into organizations!](https://www.linkedin.com/feed/update/urn:li:activity:7375747548692537344/)
 - MIT Technology Review / [Nobody knows how AI works](https://www.technologyreview.com/2024/03/05/1089449/nobody-knows-how-ai-works/) 
 - [r/ThinkingDeeplyAI](https://www.reddit.com/r/ThinkingDeeplyAI/)  *A subreddit for AI professionals, researchers, and enthusiasts to explore the deeper questions / use cases of artificial intelligence.*
-- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Artificial Intelligence](https://www.youtube.com/playlist?list=PL0vfts4VzfNgNVZIPX7VIS4w2dhuwCXbN)
+- YouTube
+   - [Fireship](https://www.youtube.com/@Fireship) / [Artificial Intelligence](https://www.youtube.com/playlist?list=PL0vfts4VzfNgNVZIPX7VIS4w2dhuwCXbN)
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything)
+      - [Artificial Intelligence](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlN62aidbb13GOCjMk407H0Q)
+      - [Mindfest (Ai & Consciousness Conference)](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlOPw7Hqkc6-MXEMBy0fnZcb)
 - «Код» — журнал «Яндекс Практикума» / [Как пользоваться Hugging Face: инструкция и 9 топовых библиотек](https://thecode.media/hugging-face-kak-polzovatsya/)
 - reddit
    - [r/ArtificialInteligence](https://www.reddit.com/r/ArtificialInteligence/)
