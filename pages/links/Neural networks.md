@@ -17,3 +17,4 @@
 - Хабр / [Почему Python стал языком нейросетей и как это работает на практике](https://habr.com/ru/companies/netologyru/articles/926880/)
 - [How to Design a Neural Network](https://www.linkedin.com/feed/update/urn:li:activity:7380829912955305985/)
 - iXBT / [Физика разума машины: как геометрия помогает нам понять логику нейросетей](https://www.ixbt.com/live/science/fizika-razuma-mashiny-kak-geometriya-pomogaet-nam-ponyat-logiku-neyrosetey.html)
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [IT](https://www.youtube.com/playlist?list=PLh6dVTO7f4FbWDC3ufa8Yt1roS9HTb3H-)
