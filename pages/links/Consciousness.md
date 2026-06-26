@@ -7,6 +7,15 @@
       - [Consciousness & Philosophy](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlPvGUHcQ7JsIcm2Ob8eL2Pc)
       - [Consciousness Theories](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlN7M6CrEnBPZ2qywnGYdUDk)
       - [Bernardo Kastrup](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlN3t7uKB1psW2eaGm19AYbY)
+- iXBT
+   - [Сознание может существовать в камне, металле и других веществах](https://www.ixbt.com/live/science/soznanie-mozhet-suschestvovat-v-kamne-metalle-i-drugih-veschestvah.html)
+   - [Сознание как фундаментальная черта Вселенной: ведущий нейробиолог предлагает пересмотреть научную парадигму](https://www.ixbt.com/news/2026/05/28/soznanie-kak-fundamentalnaja-cherta-vselennoj-vedushij-nejrobiolog-predlagaet-peresmotret-nauchnuju-paradigmu.html)
+- science.mail.ru
+   - [Немецкий физик предположил, что сознание рождается не в мозге](https://science.mail.ru/news/46701-nemetskij-fizik-predpolozhil-chto-soznanie-rozhdaetsya-ne-v-mozge/)
+   - [Сознание предложено считать физической частью Вселенной](https://science.mail.ru/news/47255-soznanie-fizicheskaya-chast-vselennoj/)
+- MIT 
+   - [Is everything in the world a little bit conscious?](https://www.technologyreview.com/2021/08/25/1032149/panpsychism-conscious-world/)
+      - [LinkedIn](https://www.linkedin.com/posts/is-everything-in-the-world-a-little-bit-conscious-share-7381934006432448512--pXx/)
 
 # Wiki
 
