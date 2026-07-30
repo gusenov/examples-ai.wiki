@@ -11,6 +11,7 @@
 - Хабр
    - [Вайб-кодинг: практика, о которой почему-то не говорят](https://habr.com/ru/companies/h3llo_cloud/articles/900612/)
    - [Меня заставили повайбкодить](https://habr.com/ru/articles/905710/)
+   - [Бесплатный вайбкодинг с Qwen Code — установка, возможности](https://habr.com/ru/companies/studyai/articles/1022332/)
 - dev.by / [У технокомпаний новое требование к соискателям. Оно начинается на «вайб»](https://devby.io/news/u-tehnokompanii-novoe-trebovanie-k-soiskatelyam-ono-nachinaetsya-na-vaib)  *10 июня 2025*
 - SecurityLab.ru / [Вайб-кодинг: когда код пишется «на глаз» и это (почти) работает](https://www.securitylab.ru/news/560107.php)  *5 июня, 2025*
 - iXBT / [Вайб-кодинг: будущее программирования или временный тренд?](https://www.ixbt.com/live/sw/vayb-koding-buduschee-programmirovaniya-ili-vremennyy-trend.html)  *10 июня 2025*
@@ -18,6 +19,10 @@
 - InfoWorld.com / [How to vibe code for free, or almost free](https://www.infoworld.com/article/4075825/how-to-vibe-code-for-free-or-almost-free.html)
 - журнал «Код» / [Вайб-кодинг для джунов: как создавать проекты с помощью ИИ](https://thecode.media/vajb-koding-novichkam-nachat/)
 - [Build the “bicycle” version first. Validate the market.](https://www.linkedin.com/posts/julianaradvila01_vibecoding-ai-productmarketfit-share-7454115989241192448-UsZ1)
+- Яндекс Практикум / [Как начать вайбкодить с нуля: пошаговое руководство для новичков](https://practicum.yandex.ru/blog/kak-nachat-vaybkodit-s-nulya/)
+- Naked Science / [Самые популярные ИИ-инструменты для вайб-кодинга](https://naked-science.ru/community/1195069)
+- TheRegister.com / [I vibe coded a feed reading web app. It was enlightening and uncomfortable](https://www.theregister.com/software/2026/04/12/i-vibe-coded-web-app-it-was-enlightening-and-uncomfortable/5220052)
+   - Хабр / [«Вайб-кодинг работает, и мне это не нравится»: журналист Register о 7 неделях с Claude Code](https://habr.com/ru/news/1023072/)
 
 # What's next
 
@@ -41,6 +46,25 @@
 - [AI won’t build your startup for you](https://www.linkedin.com/posts/hectorterrero_ai-wont-build-your-startup-for-you-there-activity-7382729795773599744-mXwg/)
 - [I'm in Vibe Coding Hell](https://blog.boot.dev/education/vibe-coding-hell/)  *October 10, 2025*
    - Хабр / [Ад туториалов сменился адом вайб-кодинга](https://habr.com/ru/companies/ruvds/articles/956412/)
+- [Anyone can vibe code, just a few can build and ship real products](https://www.linkedin.com/feed/update/urn:li:activity:7488042318130933760/)
+   - Security vulnerabilities
+   - Hidden bugs and edge cases
+   - Spaghetti code / poor architecture
+   - Technical debt piling up
+   - Inconsistent coding patterns
+   - Lack of automated tests
+   - Missing or outdated documentation
+   - Performance bottlenecks
+   - Dependency/version conflicts
+   - Hallucinated or incorrect implementations 
+   - Code nobody on the team fully understands
+   - Difficult debugging and maintenance
+   - Duplicate or dead code
+   - Secrets/API keys accidentally committed
+   - Merge conflicts and integration issues
+   - Poor scalability as features grow
+- Хабр
+   - [ИИ навайбкодил операционную систему. Как результат, DOOM не запускается, интернет не включается](https://habr.com/ru/news/1007070/)
 
 # Evaluation, metrics, benchmarks
 
@@ -48,5 +72,8 @@
 
 # LOLZ
 
+- Хабр
+   - [Я сделал приложение за вечер без навыков программирования. Зачем теперь разработчики?](https://habr.com/ru/articles/1031410/)
 - [boomer coding](https://www.linkedin.com/posts/javascript-developer_activity-7387781024405016576-4dUC/)
 - [𝗩𝗶𝗯𝗲 𝗖𝗼𝗱𝗶𝗻𝗴 𝗖𝗹𝗲𝗮𝗻𝘂𝗽 𝗦𝗽𝗲𝗰𝗶𝗮𝗹𝗶𝘀𝘁](https://www.linkedin.com/posts/ai-vibecoding-softwareengineering-share-7452279985316192256-5xF5/)
+- [Are you sure?](https://www.linkedin.com/feed/update/urn:li:groupPost:121615-7473715131642826753/)
