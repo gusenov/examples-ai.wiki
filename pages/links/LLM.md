@@ -98,3 +98,7 @@
 # LangChain
 
 - [r/LangChain](https://www.reddit.com/r/LangChain/)
+
+# Papers
+
+- [LLMs Get Lost in Evolving User Intent.](https://www.linkedin.com/posts/jihoontack_excited-to-share-my-first-work-after-joining-share-7487646027995385856-dTL_/)
