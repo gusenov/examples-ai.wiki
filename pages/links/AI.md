@@ -74,6 +74,8 @@
    - [If a 1999 machine can run local AI inference today, imagine what your factory floor, greenhouse, or production line can do with modern hardware.](https://www.linkedin.com/feed/update/urn:li:groupPost:7037632-7467932511344599041/)
 - [Wan Streamer v0.1: End-to-end Real-time Interactive Foundation Models](https://wan-streamer.com/)
    - [Alibaba just made AI live video calls feel real.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_alibaba-just-made-ai-live-video-calls-feel-ugcPost-7476167496144867329-Rv8L/)
+- [Stanford CS153 Frontier Systems](https://www.youtube.com/playlist?list=PLoROMvodv4rN447WKQ5oz_YdYbS74M5IA)
+   - [Stanford’s CS153 might be the best AI series online right now.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_stanfords-cs153-might-be-the-best-ai-series-share-7479203054232309760-Ngc4/)
 
 # History
 
