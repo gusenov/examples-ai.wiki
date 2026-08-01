@@ -1,3 +1,6 @@
-- The GitHub Blog / [5 tips for writing better custom instructions for Copilot](https://github.blog/ai-and-ml/github-copilot/5-tips-for-writing-better-custom-instructions-for-copilot/)
+- The GitHub Blog
+   - [5 tips for writing better custom instructions for Copilot](https://github.blog/ai-and-ml/github-copilot/5-tips-for-writing-better-custom-instructions-for-copilot/)
+   - [The harness is all you need (mostly)](https://github.blog/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/)  *A practical GitHub Copilot workflow for prototyping, planning, implementing, and reviewing software without chasing every new AI tool.*
+      - [You're not behind. There's no secret everyone else has.](https://www.linkedin.com/posts/youre-not-behind-theres-no-secret-everyone-share-7488030312623415296-zJrr/)
 - [r/GithubCopilot](https://www.reddit.com/r/GithubCopilot/)
 - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [GitHub Copilot](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMGCbXnsDGSERwTO74-TEFJJ)
