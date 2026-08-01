@@ -18,6 +18,10 @@
 - Хабр / [Реализуем компьютерное зрение на практике](https://habr.com/ru/companies/otus/articles/968010/)
 - [r/computervision](https://www.reddit.com/r/computervision/)
 
+# OpenCV
+
+- [Object Detection with OpenCV 5 in C++: YOLO26 Pose and Segmentation](https://learnopencv.com/opencv-5-cpp-object-detection-yolo26/)
+
 # History, evolution
 
 - Хабр
