@@ -1,0 +1,1 @@
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  *DeepSeek Harness: Everything is a Plugin.*
