@@ -14,6 +14,8 @@
       - [Why People Demanded Privacy to Confide in the World’s First Chatbot](https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot)
       - [In 2016, Microsoft’s Racist Chatbot Revealed the Dangers of Online Conversation](https://spectrum.ieee.org/in-2016-microsofts-racist-chatbot-revealed-the-dangers-of-online-conversation)
       - [For Centuries, People Dreamed of a Machine That Could Produce Language. Then OpenAI Made One](https://spectrum.ieee.org/for-centuries-people-dreamed-of-a-machine-that-can-produce-language-then-openai-made-one)
+- YouTube
+   - [A Brief History of Natural Language Processing - From 1950 to NOW](https://www.youtube.com/watch?v=aG4RvZy90eE)
 
 # Virtual assistants
 
