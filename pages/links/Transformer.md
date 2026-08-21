@@ -12,3 +12,9 @@
    - [Can you get AGI from a Transformer?](https://www.lesswrong.com/posts/SkcM4hwgH3AP6iqjs/can-you-get-agi-from-a-transformer) by *Steven Byrnes*
    - [Modern Transformers are AGI, and Human-Level](https://www.lesswrong.com/posts/gP8tvspKG79RqACTn/modern-transformers-are-agi-and-human-level) by *abramdemski*
 - [Transformer Explainer: LLM Transformer Model Visually Explained](https://poloclub.github.io/transformer-explainer/)
+
+# Courses
+
+- YouTube
+   - [Stanford CS229 Machine Learning | Spring 2026 | Lecture 14: Transformers, In-Context Learning](https://www.youtube.com/watch?v=pwQ0l4hFCVI)
+      - [It’s the clearest end-to-end explanation I’ve seen of how ChatGPT and Claude AI are actually built.](https://www.linkedin.com/posts/linasbeliunas_instead-of-watching-2-hours-of-netflix-tonight-ugcPost-7494818412448342016-HtdU/)

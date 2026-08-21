@@ -117,6 +117,7 @@
 - [A list of publicly-accessible courses from CMU, ranging from machine learning to computer systems to CS theory](https://fanpu.io/cmu-online/) by [Fan Pu Zeng](https://twitter.com/FanPu_Zeng/status/1613024292756946945)
 - [36-708 Statistical Machine Learning, Spring 2018](https://www.stat.cmu.edu/~larry/=sml/) by *Larry Wasserman*
 - [CS281: Advanced Machine Learning](https://groups.seas.harvard.edu/courses/cs281/)
+- [CS229: Machine Learning](https://cs229.stanford.edu/index.html-spr26)
 
 # Papers
 
