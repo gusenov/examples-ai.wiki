@@ -36,14 +36,6 @@
    - [r/LocalLLM](https://www.reddit.com/r/LocalLLM/)
    - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/)
 
-# MCP (Model Context Protocol)
-
-- HuggingFace.com / [Learn](https://huggingface.co/learn) / [MCP Course](https://huggingface.co/learn/mcp-course/)
-- The GitHub Blog / [What the heck is MCP and why is everyone talking about it?](https://github.blog/ai-and-ml/llms/what-the-heck-is-mcp-and-why-is-everyone-talking-about-it/)  *TL;DR: It’s an open standard for connecting LLMs to data and tools.*
-- GitHub / [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp)  *A zero-configuration tool for automatically exposing FastAPI endpoints as Model Context Protocol (MCP) tools.*
-   - [Turn any FastAPI app into an MCP server!](https://www.linkedin.com/posts/akshay-pachaar_turn-any-fastapi-app-into-an-mcp-server-activity-7317169010377216000-XmlQ/)
-- KDnuggets.com / [Building A Simple MCP Server](https://www.kdnuggets.com/building-a-simple-mcp-server)  *Give your LLMs the extra ability to fetch live stock prices, compare them, and provide historical analysis by implementation tools within the MCP Server.*
-
 # From scratch, reinventing a wheel
 
 - freeCodeCamp.org
