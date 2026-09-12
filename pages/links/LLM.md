@@ -10,6 +10,10 @@
 - [The Big LLM Architecture Comparison](https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison) by *SEBASTIAN RASCHKA, PHD*
    - Хабр / [Эволюция архитектур больших языковых моделей: от GPT-2 к современным решениям](https://habr.com/ru/articles/931382/)
 
+# What's next
+
+- [we're about to enter an age where information is going to be a lot more hidden](https://www.linkedin.com/posts/mo-tasem-zakarneh-117a161a8_i-am-quite-surprised-at-how-few-people-actually-share-7503652005786173440-bDFH/)
+
 # misc.
 
 - [Cake](https://github.com/evilsocket/cake)  *is a Rust framework for distributed inference of large models like LLama3 based on Candle.*
