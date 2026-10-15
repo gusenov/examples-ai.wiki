@@ -84,6 +84,7 @@
 - WIRED / [8 Google Employees Invented Modern AI. Here’s the Inside Story](https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/)  *They met by chance, got hooked on an idea, and wrote the “Transformers” paper—the most consequential tech breakthrough in recent history.*
 - Хабр / [История ИИ на пальцах — от перцептрона до GPT-4o](https://habr.com/ru/articles/900228/)
 - [Фейнман про нейронки](https://www.youtube.com/watch?v=C-yFD_ZU54c)
+- [От «электронного мозга» до ChatGPT: 70 лет AI на обложках журналов](https://www.linkedin.com/posts/%D0%BE%D1%82-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0-%D0%B4%D0%BE-chatgpt-70-%D0%BB%D0%B5%D1%82-ugcPost-7516155429941465088-7sfQ/)
 
 # Today
 
