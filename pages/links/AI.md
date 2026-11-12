@@ -76,6 +76,7 @@
    - [Alibaba just made AI live video calls feel real.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_alibaba-just-made-ai-live-video-calls-feel-ugcPost-7476167496144867329-Rv8L/)
 - [Stanford CS153 Frontier Systems](https://www.youtube.com/playlist?list=PLoROMvodv4rN447WKQ5oz_YdYbS74M5IA)
    - [Stanford’s CS153 might be the best AI series online right now.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_stanfords-cs153-might-be-the-best-ai-series-share-7479203054232309760-Ngc4/)
+- [Бен Аффлек: «AI - это просто линейная алгебра. Он не думает»](https://www.linkedin.com/posts/%D0%B1%D0%B5%D0%BD-%D0%B0%D1%84%D1%84%D0%BB%D0%B5%D0%BA-ai-%D1%8D%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F-%D0%B0%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0-ugcPost-7521135819466911744-B2jr/)
 
 # History
 
