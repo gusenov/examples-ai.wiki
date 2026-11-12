@@ -400,3 +400,7 @@
 # GitHub
 
 - [sipeed/picoclaw](https://github.com/sipeed/picoclaw)  *Ultra-Efficient AI Assistant in Go*
+
+# Quotes
+
+- ["Intelligence is not what you know, but what you do when you do not know." (Jean Piaget)](https://www.linkedin.com/posts/sdalbera_share-7526296583844343808--bSC/)
