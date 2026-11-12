@@ -40,6 +40,7 @@
 
 - [The Emperor Has No Clothes: How to Code Claude Code in 200 Lines of Code](https://www.mihaileric.com/The-Emperor-Has-No-Clothes/) by *Mihail Eric*
    - Хабр / [А король-то голый! Как написать свой Claude Code в 200 строках кода](https://habr.com/ru/articles/983968/)
+- YouTube / [The Modern Software Developer](https://www.youtube.com/@modernsoftwaredeveloper) / [How to code Claude Code in ~200 lines of code](https://www.youtube.com/watch?v=s7ZzkdvCMDY)
 
 # History, evolution
 
